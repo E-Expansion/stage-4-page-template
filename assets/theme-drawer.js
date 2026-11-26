@@ -241,10 +241,24 @@ export class ThemeDrawer extends Component {
     onAnimationEnd(panel, () => panel.classList.remove(openClass), { subtree: false });
 
     this.setAttribute('open', '');
+    this.#setTriggersExpanded(true);
     this.dispatchEvent(new DrawerOpenEvent());
 
     document.addEventListener('keydown', this.#onKeyDown);
     panel.addEventListener('click', this.#onBackdropClick);
+  }
+
+  /**
+   * Keeps aria-expanded on the buttons that control this drawer in sync, so screen
+   * readers announce whether the drawer is open.
+   *
+   * @param {boolean} expanded
+   */
+  #setTriggersExpanded(expanded) {
+    if (!this.id) return;
+    for (const trigger of document.querySelectorAll(`[aria-controls="${CSS.escape(this.id)}"][aria-expanded]`)) {
+      trigger.setAttribute('aria-expanded', String(expanded));
+    }
   }
 
   /**
@@ -328,6 +342,7 @@ export class ThemeDrawer extends Component {
     const { panel } = this.refs;
 
     this.removeAttribute('open');
+    this.#setTriggersExpanded(false);
     this.dispatchEvent(new DrawerCloseEvent());
 
     unlockScroll(panel);

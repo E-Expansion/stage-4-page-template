@@ -5,6 +5,29 @@ import { debounce, fetchConfig, onAnimationEnd } from '@theme/utilities';
 /** How long the notification stays visible. */
 const DISPLAY_DURATION = 5000;
 
+/** Session storage key set once the notification has been shown in this visit. */
+const SHOWN_KEY = 'cart-notification-shown';
+
+/**
+ * Whether the notification was already shown in this visit (browser tab session).
+ * @returns {boolean}
+ */
+function wasShownThisVisit() {
+  try {
+    return sessionStorage.getItem(SHOWN_KEY) === 'true';
+  } catch {
+    return false;
+  }
+}
+
+function rememberShown() {
+  try {
+    sessionStorage.setItem(SHOWN_KEY, 'true');
+  } catch {
+    // Storage unavailable (private mode): the notification then shows on every add
+  }
+}
+
 /**
  * "Added to cart" notification at the top right of the page
  * (snippets/cart-notification.liquid).
@@ -74,6 +97,16 @@ class CartNotificationComponent extends Component {
         // Wait a frame so a cart drawer that auto-opens for this add has opened; it already shows the item
         requestAnimationFrame(() => {
           if (document.querySelector('#cart-drawer[open]')) return;
+
+          // Shoppers found the popup intrusive when it came back for every product. It shows
+          // for the first add of a visit (confirmation plus the way to the cart); later adds
+          // are confirmed by the add button itself and the cart count, and announced here
+          if (wasShownThisVisit()) {
+            this.#announce(item);
+            return;
+          }
+
+          rememberShown();
           this.#show(item);
         });
       })
@@ -81,6 +114,17 @@ class CartNotificationComponent extends Component {
         // Failed adds are reported by the product form itself
       });
   };
+
+  /**
+   * Tells screen reader users about an add without showing the notification.
+   *
+   * @param {any} item - Line item from the Ajax cart.
+   */
+  #announce(item) {
+    const { panel, status } = this.refs;
+    const heading = panel.querySelector('.cart-notification__heading')?.textContent?.trim() ?? '';
+    status.textContent = `${heading}: ${item.product_title ?? item.title ?? ''}`;
+  }
 
   /**
    * Fills in the item and shows the notification.

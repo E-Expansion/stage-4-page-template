@@ -4,6 +4,8 @@
   its only option is colour: then it adds the colour shown, and hovering or tapping a
   swatch switches the variant it adds (assets/product-tile.js). Other products link to
   the product page to choose options. Renders nothing for sold-out products.
+  While an add is sent the button pulses (data-state="adding"), then shows a check mark
+  (data-state="added"); see assets/product-tile.js.
   Styled by product-tile.
 
   Used by product-tile (cards) and product-row (search results).
@@ -84,6 +86,12 @@
           aria-label="{{ 'actions.add_to_cart' | t }}: {{ label_title }}"
         >
           {{ cart_icon }}
+          <span
+            class="svg-wrapper product-tile__cart-added"
+            aria-hidden="true"
+          >
+            {{- 'icon-checkmark.svg' | inline_asset_content -}}
+          </span>
         </button>
       {%- endform -%}
     </product-form-component>

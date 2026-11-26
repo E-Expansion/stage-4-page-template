@@ -172,6 +172,10 @@ export class CartItemsComponent extends createViewEventElement(Component) {
     // If the cart item row is the last row, optimistically trigger the cart empty state
     const isEmptyCart = rowsToRemove.length == this.refs.cartItemRows.length;
 
+    // The remove button that has focus is about to disappear; keyboard users would be
+    // dropped at the start of the page (or of the drawer). Move focus on first.
+    const hadFocus = rowsToRemove.some((row) => row.contains(document.activeElement));
+
     const template = document.getElementById('empty-cart-template');
     if (isEmptyCart && template instanceof HTMLTemplateElement) {
       const clone = document.importNode(template.content, true);
@@ -179,10 +183,13 @@ export class CartItemsComponent extends createViewEventElement(Component) {
       startViewTransition(() => {
         document.getElementById('cart-drawer-heading')?.remove();
         this.replaceChildren(clone);
+        if (hadFocus) this.#focusAfterRemoval([]);
       }, [this.isDrawer ? 'empty-cart-drawer' : 'empty-cart-page']);
 
       return;
     }
+
+    if (hadFocus) this.#focusAfterRemoval(rowsToRemove);
 
     // Add class to the row to trigger the animation
     rowsToRemove.forEach((row) => {
@@ -196,6 +203,31 @@ export class CartItemsComponent extends createViewEventElement(Component) {
       // Remove the row after the animation ends
       onAnimationEnd(row, remove);
     });
+  }
+
+  /**
+   * Moves keyboard focus to the next sensible place after cart lines are removed: the
+   * remove button of the following line (or the previous one when the last line went),
+   * otherwise the drawer's close button.
+   *
+   * @param {HTMLElement[]} removedRows - Rows that are being removed.
+   */
+  #focusAfterRemoval(removedRows) {
+    const allRows = this.refs.cartItemRows ?? [];
+    const lastRemovedIndex = Math.max(-1, ...removedRows.map((row) => allRows.indexOf(row)));
+    const isKept = (/** @type {HTMLElement} */ row) => row.isConnected && !removedRows.includes(row);
+    const next =
+      allRows.slice(lastRemovedIndex + 1).find(isKept) ??
+      allRows.slice(0, Math.max(0, lastRemovedIndex)).reverse().find(isKept);
+
+    const focusable = 'button:not([disabled]), a[href], input:not([disabled])';
+    /** @type {HTMLElement | null | undefined} */
+    const target =
+      next?.querySelector('[on\\:click^="/onLineItemRemove"]') ??
+      next?.querySelector(focusable) ??
+      this.closest('dialog')?.querySelector('.theme-drawer__close-button');
+
+    target?.focus({ preventScroll: false });
   }
 
   /**

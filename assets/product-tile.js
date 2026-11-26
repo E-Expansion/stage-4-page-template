@@ -1,4 +1,8 @@
 import { Component } from '@theme/component';
+import { StandardEvents } from '@shopify/events';
+
+/** How long the round cart button shows its "added" check mark. */
+const ADDED_DURATION = 2000;
 
 /**
  * Product tile colour swatches: hovering, focusing or tapping a swatch shows that colour's
@@ -7,6 +11,11 @@ import { Component } from '@theme/component';
  * the add-to-cart form add it (snippets/product-cart-button.liquid). The
  * swatch images are preloaded when the pointer first reaches the swatch row, so the
  * swap is instant. Without this script the tile shows its default image and links.
+ *
+ * The round cart button also shows its own progress: busy (and disabled, so a second
+ * click cannot add the item twice) while the add is sent, then a check mark. The add
+ * can take a moment, especially the first one, when Shopify still has to create the
+ * cart, and without this the button looked as if the click had done nothing.
  *
  * @typedef {object} Refs
  * @property {HTMLImageElement} [image] - The tile image.
@@ -18,6 +27,63 @@ import { Component } from '@theme/component';
  */
 class ProductTileComponent extends Component {
   #preloaded = false;
+
+  /** @type {number | undefined} */
+  #addedTimer;
+
+  connectedCallback() {
+    super.connectedCallback();
+    // Dispatched by the tile's product-form-component and bubbles up through the tile
+    this.addEventListener(StandardEvents.cartLinesUpdate, this.#handleCartAdd);
+  }
+
+  disconnectedCallback() {
+    super.disconnectedCallback();
+    this.removeEventListener(StandardEvents.cartLinesUpdate, this.#handleCartAdd);
+    window.clearTimeout(this.#addedTimer);
+  }
+
+  /**
+   * Shows the add's progress on the round cart button.
+   *
+   * @param {import('@shopify/events').CartLinesUpdateEvent} event
+   */
+  #handleCartAdd = (event) => {
+    if (event.action !== 'add') return;
+
+    const button = this.querySelector('product-form-component button[name="add"]');
+    if (!(button instanceof HTMLButtonElement)) return;
+
+    const hadFocus = document.activeElement === button;
+    window.clearTimeout(this.#addedTimer);
+    button.dataset.state = 'adding';
+    button.setAttribute('aria-busy', 'true');
+    button.disabled = true;
+
+    const finish = (/** @type {boolean} */ added) => {
+      button.removeAttribute('aria-busy');
+      button.disabled = false;
+      // Disabling the button drops keyboard focus; give it back
+      if (hadFocus && document.activeElement !== button) button.focus({ preventScroll: true });
+
+      if (!added) {
+        delete button.dataset.state;
+        return;
+      }
+
+      button.dataset.state = 'added';
+      this.#addedTimer = window.setTimeout(() => {
+        delete button.dataset.state;
+      }, ADDED_DURATION);
+    };
+
+    if (!event.promise) {
+      finish(true);
+      return;
+    }
+
+    event.promise.then(({ detail }) => finish(!detail?.didError)).catch(() => finish(false));
+  };
 
   /**
    * Shows the colour of the swatch that was hovered, focused or tapped.

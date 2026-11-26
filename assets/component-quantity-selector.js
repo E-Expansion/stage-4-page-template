@@ -25,6 +25,9 @@ export class QuantitySelectorComponent extends Component {
   serverDisabledPlus = false;
   initialized = false;
 
+  /** Value applied with Enter, so the blur that follows does not send it again. */
+  #committedOnEnter = /** @type {string | null} */ (null);
+
   connectedCallback() {
     super.connectedCallback();
 
@@ -226,8 +229,29 @@ export class QuantitySelectorComponent extends Component {
    * Validates and snaps to valid values.
    * @param {Event} event - The event.
    */
+  /**
+   * Applies a typed cart quantity on Enter. The cart's quantity inputs sit in the cart form,
+   * whose submit button is Check out, so Enter would otherwise send the shopper to the
+   * checkout instead of updating the line. Only bound on cart lines
+   * (snippets/quantity-selector.liquid); on the product page Enter still adds to the cart.
+   *
+   * @param {KeyboardEvent} event
+   */
+  commitOnEnter(event) {
+    if (event.key !== 'Enter' || event.isComposing) return;
+    if (!(event.target instanceof HTMLInputElement)) return;
+
+    event.preventDefault();
+    this.setQuantity(event);
+    this.#committedOnEnter = this.refs.quantityInput.value;
+  }
+
   setQuantity(event) {
     if (!(event.target instanceof HTMLInputElement)) return;
+
+    const committed = this.#committedOnEnter;
+    this.#committedOnEnter = null;
+    if (event.type === 'blur' && committed !== null && event.target.value === committed) return;
 
     event.preventDefault();
     const { quantityInput } = this.refs;

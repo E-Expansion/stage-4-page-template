@@ -69,6 +69,9 @@
       data-min="{{ variant.quantity_rule.min | default: 1 }}"
       on:blur="/setQuantity"
       on:focus="/selectInputValue"
+      {% if line_index %}
+        on:keydown="/commitOnEnter"
+      {% endif %}
       ref="quantityInput"
       aria-live="polite"
       aria-label="{{ 'accessibility.quantity' | t }}"

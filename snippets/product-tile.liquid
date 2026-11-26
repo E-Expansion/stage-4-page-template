@@ -357,6 +357,46 @@
       width: 2.25rem;
       height: 2.25rem;
     }
+
+    /* Add progress (assets/product-tile.js): pulse while sending, then a check mark */
+    .product-tile__cart-added {
+      display: none;
+    }
+
+    &[data-state='adding'] {
+      cursor: progress;
+
+      .svg-wrapper {
+        animation: product-tile-cart-pulse 0.8s var(--animation-easing) infinite alternate;
+      }
+    }
+
+    &[data-state='added'] {
+      .svg-wrapper:not(.product-tile__cart-added) {
+        display: none;
+      }
+
+      .product-tile__cart-added {
+        display: inline-flex;
+      }
+    }
+
+    &:disabled {
+      opacity: 1;
+    }
+  }
+
+  @keyframes product-tile-cart-pulse {
+    to {
+      opacity: 0.35;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .product-tile__cart[data-state='adding'] .svg-wrapper {
+      animation: none;
+      opacity: 0.5;
+    }
   }
 
   .product-tile__footer {

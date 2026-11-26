@@ -1,7 +1,9 @@
 {%- doc -%}
   Renders the "Added to cart" notification that appears at the top right of every page
-  when something is added to the cart, from anywhere (product tiles, search results,
-  product page, quick add). Shows the item's image, title and variant, a quantity stepper
+  the first time in a visit that something is added to the cart, from anywhere (product
+  tiles, search results, product page, quick add). Later adds in the same visit only
+  update the cart count and the add button, and are announced to screen readers: user
+  testing showed a popup on every add was felt as intrusive. Shows the item's image, title and variant, a quantity stepper
   and a remove button for that cart line, and "View cart" (opens the cart drawer when there
   is one) and "Check out". Hides after a few seconds, pauses while hovered or focused.
   Skipped when the cart drawer opens for the same add. The border uses the palette's
