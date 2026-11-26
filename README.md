@@ -194,4 +194,3 @@ The values must come from Shopify's standard definition. If they come from a sel
 ## Known gaps
 
 - **Off-white page background:** the designs use an off-white page background with white cards. There is no palette slot for it yet, so pages are currently white.
-- **Unused old header snippets:** `snippets/header-drawer.liquid` and `snippets/header-row.liquid` belong to the old Horizon header. They are no longer used and show up as Theme Check warnings.
