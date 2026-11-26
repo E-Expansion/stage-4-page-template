@@ -13,8 +13,9 @@
 
   Two layouts share this lookup so every place shows the same colours in the same order:
   - 'links': <li> items with a real link per colour, for the product page variant picker.
-  - 'swatches': swatch buttons that preview the colour in a product-tile-component
-    (assets/product-tile.js), for product cards and search results.
+  - 'swatches': swatch links to each colour's page that also preview the colour on hover
+    or focus in a product-tile-component (assets/product-tile.js), for product cards and
+    search results.
 
   @param {object} product - The product being shown
   @param {string} layout - 'links' or 'swatches'
@@ -142,11 +143,11 @@
         endif
         assign linked_variant = linked.selected_or_first_available_variant
       %}
-      <button
-        type="button"
+      <a
+        href="{{ linked.url }}"
         class="product-tile__swatch"
-        aria-label="{{ linked_name | escape }}"
-        aria-pressed="{{ is_current }}"
+        aria-label="{{ linked.title | escape }}"
+        data-selected="{{ is_current }}"
         {% if linked_swatch != blank %}
           style="--swatch-color: {{ linked_swatch }};"
         {% endif %}
@@ -163,8 +164,7 @@
         ref="swatches[]"
         on:pointerenter="/preview"
         on:focus="/preview"
-        on:click="/preview"
-      ></button>
+      ></a>
     {%- endif -%}
   {%- endfor -%}
 

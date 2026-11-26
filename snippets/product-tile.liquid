@@ -289,9 +289,13 @@
     margin-block-start: var(--padding-3xs);
   }
 
+  /* Each swatch links to its colour (assets/product-tile.js previews it on hover or focus) */
   .product-tile__swatch {
     --product-tile-swatch-size: 0.875rem;
 
+    position: relative;
+    display: block;
+    flex-shrink: 0;
     width: var(--product-tile-swatch-size);
     height: var(--product-tile-swatch-size);
     padding: 0;
@@ -308,8 +312,15 @@
       --product-tile-swatch-size: 1rem;
     }
 
+    /* Larger tap target than the visible dot */
+    &::before {
+      content: '';
+      position: absolute;
+      inset: -0.3rem;
+    }
+
     /* Ring around the colour that is shown */
-    &[aria-pressed='true'] {
+    &[data-selected='true'] {
       box-shadow: 0 0 0 2px var(--color-background), 0 0 0 3px var(--color-foreground);
     }
 

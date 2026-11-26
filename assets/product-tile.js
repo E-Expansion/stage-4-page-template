@@ -5,12 +5,13 @@ import { StandardEvents } from '@shopify/events';
 const ADDED_DURATION = 2000;
 
 /**
- * Product tile colour swatches: hovering, focusing or tapping a swatch shows that colour's
+ * Product tile colour swatches: hovering or focusing a swatch shows that colour's
  * image in the tile, points the title and cart links at that variant (or, for linked
  * colours, that product, whose title is shown as well) and makes
  * the add-to-cart form add it (snippets/product-cart-button.liquid). The
  * swatch images are preloaded when the pointer first reaches the swatch row, so the
  * swap is instant. Without this script the tile shows its default image and links.
+ * The swatches themselves are links, so clicking or tapping one opens that colour.
  *
  * The round cart button also shows its own progress: busy (and disabled, so a second
  * click cannot add the item twice) while the add is sent, then a check mark. The add
@@ -21,7 +22,7 @@ const ADDED_DURATION = 2000;
  * @property {HTMLImageElement} [image] - The tile image.
  * @property {HTMLAnchorElement} [link] - Title link (stretched over the tile).
  * @property {HTMLAnchorElement} [cartLink] - Cart button that links to the product page.
- * @property {HTMLButtonElement[]} [swatches] - Colour swatches.
+ * @property {HTMLAnchorElement[]} [swatches] - Colour swatch links.
  *
  * @extends {Component<Refs>}
  */
@@ -86,17 +87,17 @@ class ProductTileComponent extends Component {
   };
 
   /**
-   * Shows the colour of the swatch that was hovered, focused or tapped.
+   * Shows the colour of the swatch that was hovered or focused.
    *
    * @param {Event} event
    */
   preview(event) {
     const swatch = event.target;
-    if (!(swatch instanceof HTMLButtonElement)) return;
-    if (swatch.getAttribute('aria-pressed') === 'true') return;
+    if (!(swatch instanceof HTMLElement)) return;
+    if (swatch.dataset.selected === 'true') return;
 
     for (const other of this.refs.swatches ?? []) {
-      other.setAttribute('aria-pressed', String(other === swatch));
+      other.dataset.selected = String(other === swatch);
     }
 
     const { image, link, cartLink } = this.refs;

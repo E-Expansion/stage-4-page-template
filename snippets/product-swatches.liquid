@@ -1,9 +1,10 @@
 {%- doc -%}
   Renders a product's colour swatches. Products with linked colours (separate products per
   colour, custom.variant_a/b/c) show those, via the linked-colors snippet; hovering one
-  previews that product's image and points the title and links at it. Otherwise hovering,
-  focusing or tapping one previews that colour's variant image, points the links at that
-  variant and makes the cart button add it (assets/product-tile.js).
+  previews that product's image and points the title and links at it. Otherwise hovering
+  or focusing one previews that colour's variant image, points the links at that variant
+  and makes the cart button add it (assets/product-tile.js). Every swatch is a link:
+  clicking or tapping it opens that colour's page (or variant).
   Must sit inside a <product-tile-component> whose image has ref="image" and whose title
   link has ref="link". Renders nothing when the product has no colour option.
 
@@ -25,7 +26,7 @@
     render 'linked-colors', product: product, layout: 'swatches', limit: settings.product_tile_max_swatches
   endcapture
   assign linked_swatches = linked_swatches | strip
-  # Number of colour buttons, for the group label ("3 colours")
+  # Number of colour swatches, for the group label ("3 colours")
   assign linked_count = linked_swatches | split: 'ref="swatches[]"' | size | minus: 1
 %}
 
@@ -112,11 +113,11 @@
           endfor
         endif
       %}
-      <button
-        type="button"
+      <a
+        href="{{ value_variant.url | default: product.url }}"
         class="product-tile__swatch"
-        aria-label="{{ value.name | escape }}"
-        aria-pressed="{{ value.selected }}"
+        aria-label="{{ product.title | escape }} - {{ value.name | escape }}"
+        data-selected="{{ value.selected }}"
         style="
           {% if value.swatch.color %}--swatch-color: {{ value.swatch.color }};{% endif %}
           {% if value.swatch.image %}--swatch-image: url({{ value.swatch.image | image_url: width: 64 }});{% endif %}
@@ -133,8 +134,7 @@
         ref="swatches[]"
         on:pointerenter="/preview"
         on:focus="/preview"
-        on:click="/preview"
-      ></button>
+      ></a>
     {% endfor %}
     {% if hidden_count > 0 %}
       <span class="product-tile__swatch-more">+{{ hidden_count }}</span>

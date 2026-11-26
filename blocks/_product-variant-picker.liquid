@@ -3,7 +3,9 @@
   laptop"). Values that cannot be bought with the current selection show as sold out but stay
   selectable. The size option (named in the block settings) shows two extra variant
   metafields: custom.size_dimensions under each value and custom.size_note after the
-  selected value, plus an optional size guide page in a dialog.
+  selected value, plus an optional size guide page in a dialog, opened by a button with a
+  ruler icon directly under the size values (user testing showed a small link in the
+  option header was overlooked).
 
   Colours are separate products (linked variations), so every colour has its own URL and
   page in search results. Each product links its sibling colours through the product
@@ -130,17 +132,6 @@
               {%- if size_note != blank %}, {{ size_note | escape }}{% endif -%}
             </span>
           </p>
-
-          {% if is_size and guide_page != blank and guide_label != blank %}
-            <button
-              type="button"
-              class="variant-option__guide"
-              aria-haspopup="dialog"
-              on:click="/openGuide"
-            >
-              {{ guide_label }}
-            </button>
-          {% endif %}
         </div>
 
         <div class="variant-option__values">
@@ -186,6 +177,24 @@
             </label>
           {% endfor %}
         </div>
+
+        {% comment %} Directly under the sizes, where shoppers decide, so it is not missed {% endcomment %}
+        {% if is_size and guide_page != blank and guide_label != blank %}
+          <button
+            type="button"
+            class="variant-option__guide"
+            aria-haspopup="dialog"
+            on:click="/openGuide"
+          >
+            <span
+              class="svg-wrapper"
+              aria-hidden="true"
+            >
+              {{- 'icon-ruler.svg' | inline_asset_content -}}
+            </span>
+            {{ guide_label }}
+          </button>
+        {% endif %}
       </div>
     {% endfor %}
     {% endunless %}
@@ -258,10 +267,17 @@
     color: var(--color-foreground);
   }
 
+  /* Size guide button under the size values: icon, label and colour make it stand out */
   .variant-option__guide {
-    padding: var(--padding-2xs) var(--padding-sm);
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    gap: var(--gap-xs);
+    min-height: var(--minimum-touch-target);
+    padding: var(--padding-xs) var(--padding-md);
     font-family: inherit;
-    font-size: var(--font-size--xs);
+    font-size: var(--font-size--sm);
+    font-weight: var(--font-heading--weight);
     color: var(--variant-guide-text, var(--color-primary-button-text));
     background-color: var(--variant-guide-background, var(--color-primary-button-background));
     border: 0;
@@ -271,6 +287,17 @@
 
     &:hover {
       opacity: var(--opacity-80);
+    }
+
+    &:focus-visible {
+      outline: var(--focus-outline-width, 2px) solid var(--color-foreground);
+      outline-offset: var(--focus-outline-offset, 2px);
+    }
+
+    .svg-wrapper,
+    svg {
+      width: var(--icon-size-sm);
+      height: var(--icon-size-sm);
     }
   }
 
@@ -419,7 +446,7 @@
       "type": "text",
       "id": "size_guide_label",
       "label": "t:settings.button_label",
-      "default": "Size & fit guide"
+      "default": "Find your size: size & fit guide"
     },
     {
       "type": "color",

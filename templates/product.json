@@ -42,7 +42,7 @@
           "settings": {
             "size_option": "Size",
             "size_guide_page": "size-guide",
-            "size_guide_label": "Size & fit guide",
+            "size_guide_label": "Find your size: size & fit guide",
             "size_guide_color": "{{ settings.color_palette.color3 }}"
           },
           "blocks": {}
