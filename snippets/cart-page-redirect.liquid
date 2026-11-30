@@ -1,0 +1,53 @@
+{%- doc -%}
+  Sends shoppers who open the cart page (/cart) to the cart drawer instead, when the store
+  uses a drawer (Theme settings > Cart > Cart type). Every "View cart" link already opens the
+  drawer, so the cart page is only reached by typing the URL or an old link.
+
+  On the cart page it goes back to the previous page of this store (or the homepage) and
+  leaves a flag in sessionStorage; on the next page that flag opens the cart drawer once.
+  The cart page itself stays as a fallback when JavaScript is off, and in the theme editor.
+
+  Rendered once in the head of layout/theme.liquid, so the redirect happens before the cart
+  page paints.
+
+  @example
+  {% render 'cart-page-redirect' %}
+{%- enddoc -%}
+
+{%- if settings.cart_type == 'drawer' and request.design_mode == false -%}
+  {%- if template.name == 'cart' -%}
+    <script>
+      (() => {
+        const home = {{ routes.root_url | json }};
+        const cartPath = {{ routes.cart_url | json }};
+        let target = home;
+        try {
+          const previous = document.referrer ? new URL(document.referrer) : null;
+          if (previous && previous.origin === location.origin && previous.pathname !== cartPath) {
+            target = previous.pathname + previous.search;
+          }
+          sessionStorage.setItem('cart-drawer-open', '1');
+        } catch {
+          // No sessionStorage (e.g. strict privacy mode): still leave the cart page
+        }
+        location.replace(target);
+      })();
+    </script>
+  {%- else -%}
+    <script type="module">
+      try {
+        if (sessionStorage.getItem('cart-drawer-open') === '1') {
+          sessionStorage.removeItem('cart-drawer-open');
+          customElements.whenDefined('theme-drawer').then(() => {
+            const cartDrawer = /** @type {(HTMLElement & { open?: () => void }) | null} */ (
+              document.getElementById('cart-drawer')
+            );
+            cartDrawer?.open?.();
+          });
+        }
+      } catch {
+        // No sessionStorage: the shopper simply stays on the page
+      }
+    </script>
+  {%- endif -%}
+{%- endif -%}

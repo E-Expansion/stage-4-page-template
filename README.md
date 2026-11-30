@@ -18,7 +18,7 @@ A generic Shopify theme template for E-Expansion, built on Shopify's **Horizon**
 | Journal (blog) | `templates/blog.json` | Done; optional store setup (see below) |
 | Article | `templates/article.json` | Done; needs store setup (see below) |
 | Contact, FAQ | `templates/page.contact.json`, `templates/page.faq.json` | Done; fill in contact details and the store's sender email |
-| Cart, 404 | `templates/cart.json`, `templates/404.json` | Horizon's cart and 404 content; the product suggestions below use the shared product tile |
+| Cart, 404 | `templates/cart.json`, `templates/404.json` | Product suggestions use the shared product tile; `/cart` redirects to the cart drawer (see below) |
 
 ## Working on the theme
 
@@ -137,6 +137,8 @@ Every colour is a separate product with its own URL (see *Colours* under Store s
 ### Cart and 404 (`templates/cart.json`, `templates/404.json`)
 
 Horizon's `main-cart` and `main-404`, followed by `curated-products` with no products picked and the collection set to *All*. The suggestions therefore use the same product tile as the rest of the store, and hidden products such as gift wrap are skipped.
+
+The store uses the cart drawer, and every "View cart" link opens it. Anyone who still opens `/cart` (a typed URL, an old link, or "Return to cart" from checkout) is sent back to the previous page of the store, or the homepage, with the cart drawer open (`snippets/cart-page-redirect.liquid`, rendered in the head of `layout/theme.liquid`). The cart page itself is left in Horizon's style. It still shows without JavaScript and in the theme editor, and is used again when *Cart type* is set to *Page*.
 
 ### Journal (`templates/blog.json`)
 
