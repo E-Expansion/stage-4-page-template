@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Le bloc promo apparaît après ce nombre de produits sur la première page",
     "seo_text_source": "Les collections utilisent leurs champs méta custom.seo_heading et custom.seo_text, les produits leur description. Le texte ci-dessous sert de solution de repli.",
     "faq_heading_title": "Utilisez [title] pour insérer le titre du produit, de la collection ou de l'article",
+    "curated_products_collection": "Utilisée si aucun produit n'est sélectionné. Les produits masqués, comme l'emballage cadeau, sont ignorés.",
     "tag_badges": "Les produits et articles ayant une balise correspondante affichent un badge coloré, par ex. « best-seller » ou « Guide d'achat ». Les règles sont vérifiées dans l'ordre et la première correspondance l'emporte.",
     "tag_badge_label": "Facultatif. Laissez vide pour afficher la balise elle-même",
     "faq_metafield": "Sur les pages produit, collection et article, les questions proviennent du champ méta custom.faq (une liste d'entrées FAQ). Les blocs de questions ci-dessous sont utilisés s'il est vide.",

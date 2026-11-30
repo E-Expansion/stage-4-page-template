@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Kampanjalohko näkyy näin monen tuotteen jälkeen ensimmäisellä sivulla",
     "seo_text_source": "Kokoelmat käyttävät metakenttiä custom.seo_heading ja custom.seo_text, tuotteet kuvaustaan. Alla oleva teksti on varavaihtoehto.",
     "faq_heading_title": "Lisää tuotteen, kokoelman tai artikkelin otsikko käyttämällä [title]",
+    "curated_products_collection": "Käytetään, kun tuotteita ei ole valittu. Piilotetut tuotteet, kuten lahjapaketointi, ohitetaan.",
     "tag_badges": "Tuotteissa ja artikkeleissa, joilla on vastaava tunniste, näkyy värillinen merkki, esim. \"best-seller\" tai \"Ostajan opas\". Säännöt tarkistetaan järjestyksessä ja ensimmäinen osuma voittaa.",
     "tag_badge_label": "Valinnainen. Jätä tyhjäksi näyttääksesi itse tunnisteen",
     "faq_metafield": "Tuote-, kokoelma- ja artikkelisivuilla kysymykset tulevat metakentästä custom.faq (luettelo UKK-merkinnöistä). Alla olevia kysymyslohkoja käytetään, kun se on tyhjä.",

@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Promosyon bloğu ilk sayfada bu kadar üründen sonra görünür",
     "seo_text_source": "Koleksiyonlar custom.seo_heading ve custom.seo_text meta alanlarını, ürünler açıklamalarını kullanır. Aşağıdaki metin yedektir.",
     "faq_heading_title": "Ürün, koleksiyon veya makale başlığını eklemek için [title] kullanın",
+    "curated_products_collection": "Ürün seçilmediğinde kullanılır. Hediye paketi gibi gizli ürünler atlanır.",
     "tag_badges": "Eşleşen etikete sahip ürün ve makalelerde renkli bir rozet gösterilir, ör. \"best-seller\" veya \"Satın alma rehberi\". Kurallar sırayla kontrol edilir ve ilk eşleşme geçerli olur.",
     "tag_badge_label": "İsteğe bağlı. Etiketin kendisini göstermek için boş bırakın",
     "faq_metafield": "Ürün, koleksiyon ve makale sayfalarında sorular custom.faq meta alanından (SSS girişleri listesi) gelir. Boş olduğunda aşağıdaki soru blokları kullanılır.",

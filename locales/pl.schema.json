@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Blok promocyjny pojawia się po tej liczbie produktów na pierwszej stronie",
     "seo_text_source": "Kolekcje używają metapól custom.seo_heading i custom.seo_text, produkty swojego opisu. Tekst poniżej jest wartością zapasową.",
     "faq_heading_title": "Użyj [title], aby wstawić tytuł produktu, kolekcji lub artykułu",
+    "curated_products_collection": "Używana, gdy nie wybrano produktów. Ukryte produkty, takie jak opakowanie prezentowe, są pomijane.",
     "tag_badges": "Produkty i artykuły z pasującym tagiem pokazują kolorową odznakę, np. \"best-seller\" lub \"Poradnik zakupowy\". Reguły są sprawdzane po kolei i wygrywa pierwsze dopasowanie.",
     "tag_badge_label": "Opcjonalnie. Pozostaw puste, aby pokazać sam tag",
     "faq_metafield": "Na stronach produktu, kolekcji i artykułu pytania pochodzą z metapola custom.faq (lista wpisów FAQ). Bloki pytań poniżej są używane, gdy jest puste.",

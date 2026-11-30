@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Kampanjblocket visas efter så här många produkter på första sidan",
     "seo_text_source": "Kollektioner använder sina metafält custom.seo_heading och custom.seo_text, produkter sin beskrivning. Texten nedan är reserv.",
     "faq_heading_title": "Använd [title] för att infoga produktens, kollektionens eller artikelns titel",
+    "curated_products_collection": "Används när inga produkter har valts. Dolda produkter, som presentinslagning, hoppas över.",
     "tag_badges": "Produkter och artiklar med en matchande tagg visar ett färgat märke, t.ex. \"best-seller\" eller \"Köpguide\". Reglerna kontrolleras i ordning och första träffen gäller.",
     "tag_badge_label": "Valfritt. Lämna tomt för att visa själva taggen",
     "faq_metafield": "På produkt-, kollektions- och artikelsidor hämtas frågorna från metafältet custom.faq (en lista med FAQ-poster). Frågeblocken nedan används när det är tomt.",

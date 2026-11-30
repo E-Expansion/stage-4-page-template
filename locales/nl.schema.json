@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Het promoblok verschijnt na dit aantal producten op de eerste pagina",
     "seo_text_source": "Collecties gebruiken hun metavelden custom.seo_heading en custom.seo_text, producten hun beschrijving. De tekst hieronder is de terugvaloptie.",
     "faq_heading_title": "Gebruik [title] om de titel van het product, de collectie of het artikel in te voegen",
+    "curated_products_collection": "Gebruikt als er geen producten zijn gekozen. Verborgen producten, zoals cadeauverpakking, worden overgeslagen.",
     "tag_badges": "Producten en artikelen met een overeenkomende tag tonen een gekleurde badge, bijv. \"best-seller\" of \"Koopgids\". Regels worden op volgorde gecontroleerd en de eerste match wint.",
     "tag_badge_label": "Optioneel. Laat leeg om de tag zelf te tonen",
     "faq_metafield": "Op product-, collectie- en artikelpagina's komen de vragen uit het metaveld custom.faq (een lijst met FAQ-items). De vraagblokken hieronder worden gebruikt als het leeg is.",

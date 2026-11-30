@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Der Promo-Block erscheint nach dieser Anzahl Produkte auf der ersten Seite",
     "seo_text_source": "Kollektionen nutzen ihre Metafelder custom.seo_heading und custom.seo_text, Produkte ihre Beschreibung. Der Text unten ist der Fallback.",
     "faq_heading_title": "Verwende [title], um den Titel des Produkts, der Kollektion oder des Artikels einzufügen",
+    "curated_products_collection": "Wird verwendet, wenn keine Produkte ausgewählt sind. Ausgeblendete Produkte wie Geschenkverpackung werden übersprungen.",
     "tag_badges": "Produkte und Artikel mit passendem Tag zeigen ein farbiges Badge, z. B. \"best-seller\" oder \"Kaufberatung\". Die Regeln werden der Reihe nach geprüft, der erste Treffer gilt.",
     "tag_badge_label": "Optional. Leer lassen, um den Tag selbst anzuzeigen",
     "faq_metafield": "Auf Produkt-, Kollektions- und Artikelseiten stammen die Fragen aus dem Metafeld custom.faq (eine Liste von FAQ-Einträgen). Die Frageblöcke unten werden verwendet, wenn es leer ist.",

@@ -1316,6 +1316,7 @@
     "collection_promo_position": "El bloque promocional aparece después de este número de productos en la primera página",
     "seo_text_source": "Las colecciones usan sus metacampos custom.seo_heading y custom.seo_text, los productos su descripción. El texto de abajo es la alternativa.",
     "faq_heading_title": "Usa [title] para insertar el título del producto, la colección o el artículo",
+    "curated_products_collection": "Se usa cuando no se eligen productos. Los productos ocultos, como el envoltorio de regalo, se omiten.",
     "tag_badges": "Los productos y artículos con una etiqueta coincidente muestran una insignia de color, p. ej. \"best-seller\" o \"Guía de compra\". Las reglas se comprueban en orden y gana la primera coincidencia.",
     "tag_badge_label": "Opcional. Déjalo vacío para mostrar la propia etiqueta",
     "faq_metafield": "En las páginas de producto, colección y artículo, las preguntas proceden del metacampo custom.faq (una lista de entradas de FAQ). Los bloques de preguntas de abajo se usan cuando está vacío.",

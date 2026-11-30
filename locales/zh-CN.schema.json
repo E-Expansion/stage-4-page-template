@@ -1316,6 +1316,7 @@
     "collection_promo_position": "促销块显示在第一页的这么多件商品之后",
     "seo_text_source": "商品系列使用元字段 custom.seo_heading 和 custom.seo_text，商品使用其描述。下方文本为备用内容。",
     "faq_heading_title": "使用 [title] 插入商品、商品系列或文章标题",
+    "curated_products_collection": "未选择产品时使用。礼品包装等隐藏产品会被跳过。",
     "tag_badges": "带有匹配标签的商品和文章会显示彩色徽章，例如“best-seller”或“选购指南”。规则按顺序检查，以第一个匹配项为准。",
     "tag_badge_label": "可选。留空则显示标签本身",
     "faq_metafield": "在商品、商品系列和文章页面上，问题来自元字段 custom.faq（FAQ 条目列表）。为空时使用下方的问题块。",

@@ -1316,6 +1316,7 @@
     "collection_promo_position": "프로모션 블록은 첫 페이지에서 이 수만큼의 제품 뒤에 표시됩니다",
     "seo_text_source": "컬렉션은 custom.seo_heading 및 custom.seo_text 메타필드를, 제품은 설명을 사용합니다. 아래 텍스트는 대체 텍스트입니다.",
     "faq_heading_title": "[title]을 사용하여 제품, 컬렉션 또는 기사 제목을 삽입하세요",
+    "curated_products_collection": "선택한 제품이 없을 때 사용됩니다. 선물 포장 같은 숨겨진 제품은 건너뜁니다.",
     "tag_badges": "일치하는 태그가 있는 제품과 기사에 색상 배지가 표시됩니다(예: \"best-seller\", \"구매 가이드\"). 규칙은 순서대로 확인되며 처음 일치하는 규칙이 적용됩니다.",
     "tag_badge_label": "선택 사항. 비워 두면 태그 자체가 표시됩니다",
     "faq_metafield": "제품, 컬렉션, 기사 페이지에서는 질문이 custom.faq 메타필드(FAQ 항목 목록)에서 가져와집니다. 비어 있으면 아래 질문 블록이 사용됩니다.",

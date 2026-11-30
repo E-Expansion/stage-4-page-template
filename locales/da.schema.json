@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Promo-blokken vises efter dette antal produkter på første side",
     "seo_text_source": "Kollektioner bruger deres metafelter custom.seo_heading og custom.seo_text, produkter deres beskrivelse. Teksten nedenfor er reserven.",
     "faq_heading_title": "Brug [title] til at indsætte produktets, kollektionens eller artiklens titel",
+    "curated_products_collection": "Bruges, når der ikke er valgt produkter. Skjulte produkter, som gaveindpakning, springes over.",
     "tag_badges": "Produkter og artikler med et matchende tag viser et farvet badge, fx \"best-seller\" eller \"Købsguide\". Reglerne tjekkes i rækkefølge, og det første match vinder.",
     "tag_badge_label": "Valgfrit. Lad være tom for at vise selve tagget",
     "faq_metafield": "På produkt-, kollektions- og artikelsider kommer spørgsmålene fra metafeltet custom.faq (en liste med FAQ-poster). Spørgsmålsblokkene nedenfor bruges, når det er tomt.",

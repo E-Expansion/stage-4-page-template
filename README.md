@@ -13,9 +13,12 @@ A generic Shopify theme template for E-Expansion, built on Shopify's **Horizon**
 | Homepage | `templates/index.json` | Done |
 | Header, top bar, footer | `sections/header-group.json`, `sections/footer-group.json` | Done |
 | Collection | `templates/collection.json` | Done; needs store setup (see below) |
-| Product | `templates/product.json` | To do (still Horizon default) |
+| Product | `templates/product.json` | Done; needs store setup (see below) |
+| Search | `templates/search.json` | Done (uses the collection sections) |
 | Journal (blog) | `templates/blog.json` | Done; optional store setup (see below) |
 | Article | `templates/article.json` | Done; needs store setup (see below) |
+| Contact, FAQ | `templates/page.contact.json`, `templates/page.faq.json` | Done; fill in contact details and the store's sender email |
+| Cart, 404 | `templates/cart.json`, `templates/404.json` | Horizon's cart and 404 content; the product suggestions below use the shared product tile |
 
 ## Working on the theme
 
@@ -66,9 +69,13 @@ All of these are snippets in `snippets/` (unless noted) and are called with `{% 
 |---|---|---|
 | `section-heading` | Heading row: title, text, and a link or side text | Category selector, curated products, UGC, press |
 | `.snap-carousel` (class in `assets/base.css`) | Grid on desktop, swipeable row on mobile | Category selector, curated products, subcategories |
-| `product-tile` (+ `assets/product-tile.js`) | Product card: badge, colour swatches with image preview on hover, rating, price, stock, add to cart | Curated products, collection grid, article sidebar |
+| `product-tile` (+ `assets/product-tile.js`) | Product card: badge, colour swatches with image preview on hover, rating, price, stock, add to cart | Curated products (homepage, cart, 404), collection and search grid, related products, article sidebar |
 | `product-row` | Product as a horizontal row: badge, image, title, short description, rating, stock, price with discount, swatches | Search drawer |
 | `product-swatches`, `product-price`, `product-stock` | Parts shared by `product-tile` and `product-row`: colour swatches (image preview on hover), price with optional "Save x%", stock status | Product tile, product row |
+| `linked-colors` | The colours of a product that are separate products (`custom.variant_a/b/c`), as links (variant picker) or swatches (cards); one lookup so every place shows the same colours | Variant picker, product swatches |
+| `variant-media-id` | ID of the gallery image that shows a variant's colour (variant image, else alt text or file name that mentions the colour) | Product gallery, product swatches |
+| `product-meta-row` | Rating, "sold this week" and stock in one row | Product meta block, sticky add to cart |
+| `product-hidden` | Whether a product stays out of lists (`seo.hidden` = 1), e.g. gift wrap | Collection and search grid, search drawer, recommendations, curated products |
 | `product-cart-button` | Round add-to-cart button; adds directly for single-variant or colour-only products (the hovered swatch picks the colour), otherwise links to the product | Product tile, product row |
 | `cart-notification` (+ `assets/cart-notification.js`) | "Added to cart" notification at the top right after any add to cart, with View cart and Check out | Layout (every page) |
 | `search-drawer` (+ `assets/search-drawer.js`) | Right-hand search panel with live results, opened from the header search fields | Header |
@@ -113,6 +120,24 @@ All of these are snippets in `snippets/` (unless noted) and are called with `{% 
 
 The search page uses the collection sections, so search results look and filter like a collection (Shop all). Searches are limited to products (`type=product`). The product listing itself is `snippets/collection-listing.liquid`, shared by both pages.
 
+### Product (`templates/product.json`)
+
+`product-main` → `product-bundle` → `seo-text` → `faq` → `related-products`
+
+`product-main` holds the breadcrumbs, the gallery (`snippets/product-gallery.liquid`) and an information column of blocks: `_product-title` → `_product-meta` (rating, sold this week, stock) → `_product-price` → `_product-variant-picker` → `_product-buy` → `_product-back-in-stock` → `_product-purchase-options` → `_product-volume-pricing` → `_product-gift-wrap` → `_product-free-gift` → `_product-usps` → `_product-shipping-countdown` → `_product-tabs` → `_product-certificate`. A sticky add-to-cart bar (`snippets/product-sticky-buy.liquid`) appears once the buy button scrolls out of view. Product structured data is output here.
+
+Every colour is a separate product with its own URL (see *Colours* under Store setup). Choosing another value (e.g. a size) re-renders the information column for that variant (`assets/product-info.js`).
+
+- `product-bundle` ("Frequently bought together") reads Search & Discovery's complementary products, else `custom.frequently_bought_together`, else `custom.frequently_bought_together_handles`. Hidden when there are none. The bundle discount is only charged when a matching automatic discount exists.
+- `related-products` ("You may also like") shows Shopify's product recommendations as product tiles.
+- `_product-gift-wrap` adds a separate gift wrap product chosen in the block settings. Hide that product from lists with `seo.hidden` (see Metafields).
+- `_product-back-in-stock` creates a customer tagged `back-in-stock` plus a product/variant tag. Email them from *Customers* when stock returns.
+- `_product-free-gift` only shows progress towards the threshold. The gift itself needs a discount or app.
+
+### Cart and 404 (`templates/cart.json`, `templates/404.json`)
+
+Horizon's `main-cart` and `main-404`, followed by `curated-products` with no products picked and the collection set to *All*. The suggestions therefore use the same product tile as the rest of the store, and hidden products such as gift wrap are skipped.
+
 ### Journal (`templates/blog.json`)
 
 `page-header` → `featured-article` → `blog-filters` (tag filters, sorting, search, article grid) → `newsletter-signup`
@@ -135,7 +160,7 @@ Each top-level menu item picks a collection. Its mega menu columns are that coll
 
 ### Reusable on any template
 
-`page-header`, `faq` (horizontal or vertical layout), `seo-text` and `newsletter-signup`.
+`page-header`, `faq` (horizontal or vertical layout), `seo-text`, `newsletter-signup` and `curated-products` (hand-picked products, or the first products of a collection when none are picked; optional "View all" link).
 
 ## Store setup
 
@@ -171,11 +196,29 @@ These are configured in Shopify admin, not in code. Pages still render without t
 | Product | `custom.tab_benefits`, `custom.tab_compare`, `custom.tab_sustainability` | Rich text | Product detail tabs: text of each tab (connected in the theme editor; empty tabs are hidden) |
 | Product | `custom.tab_benefits_heading`, `custom.tab_compare_heading`, `custom.tab_sustainability_heading` | Single-line text | Product detail tabs: heading of each tab |
 | Product | `custom.volume_tiers` | List of `volume_tier` metaobjects | "Buy more, pay less" (falls back to the tier blocks; add matching automatic discounts) |
+| Product | `custom.variant_a`, `custom.variant_b`, `custom.variant_c` | Product (reference) | The other colours of this product (see *Colours*). A pasted product URL also works, but is slower and capped by Shopify at 20 lookups per page |
+| Product | `custom.color_name` | Single-line text | Name of this product's colour in the variant picker and swatch labels (falls back to the title); removed from product titles in the mega menu |
+| Product | `custom.color_swatch` | Color | Swatch colour of this product in the variant picker and on product cards |
+| Product | `custom.frequently_bought_together` | List of products | "Frequently bought together" (when Search & Discovery has no complementary products) |
+| Product | `custom.frequently_bought_together_handles` | Single-line text | Same, as comma-separated handles (`keychain-fob, leather-care-kit`); easier to fill through a product CSV import |
+| Product | `custom.sold_this_week` | Integer | "Sold this week" label in the rating row (hidden when empty) |
+| Product | `seo.hidden` | Integer (Shopify's own) | Set to `1` to keep a product out of collections, search, recommendations and the sitemap, e.g. the gift wrap product |
+| Variant | `custom.size_dimensions` | Single-line text | Dimensions under each size value in the variant picker |
+| Variant | `custom.size_note` | Single-line text | Note after the selected size, e.g. "fits a 14\" laptop" |
 | Product | `reviews.rating`, `reviews.rating_count` | Filled by a review app | Star rating |
 
-### Colour swatches
+### Colours
 
-Swatch colours come from Shopify's standard **Color** metaobject (`shopify--color-pattern`). To set one up:
+The template supports two ways to sell a product in several colours. The variant picker, product cards and search results handle both.
+
+**1. One product per colour (used in the demo store).** Every colour gets its own URL and its own page in search results.
+1. Create a product per colour, e.g. *Weekday Satchel – Cognac* and *Weekday Satchel – Sand*.
+2. On every one of them, fill `custom.variant_a`, `custom.variant_b` and `custom.variant_c` with the colour products, in the order they should appear. A product may list itself; otherwise it is shown first.
+3. Give each product a `custom.color_name` (e.g. "Cognac") and a `custom.color_swatch`.
+
+The links are kept per product, so a new colour must be added to every sibling. A product can have at most four colours (itself plus three links).
+
+**2. Colour as a variant option.** Swatch colours then come from Shopify's standard **Color** metaobject (`shopify--color-pattern`). To set one up:
 1. Set the product category.
 2. Link the variant option to the category's Color metafield.
 3. Give each entry in *Content → Metaobjects → Color* a hex colour or image.
@@ -194,3 +237,5 @@ The values must come from Shopify's standard definition. If they come from a sel
 ## Known gaps
 
 - **Off-white page background:** the designs use an off-white page background with white cards. There is no palette slot for it yet, so pages are currently white.
+- **Horizon sections still in the theme:** Horizon's own sections (e.g. *Product list*, *Featured product*, *Slideshow*) are still available in the theme editor but are not used by any template. Those with products use Horizon's product card, not `product-tile`, so they look different from the rest of the store. Use *Curated products* instead.
+- **Colour links per product:** with one product per colour, the `custom.variant_a/b/c` links must be kept on every colour product (see *Colours*).

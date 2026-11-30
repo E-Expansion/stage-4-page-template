@@ -1316,6 +1316,7 @@
     "collection_promo_position": "Propagační blok se zobrazí po tomto počtu produktů na první stránce",
     "seo_text_source": "Kolekce používají metapole custom.seo_heading a custom.seo_text, produkty svůj popis. Text níže je záložní.",
     "faq_heading_title": "Pomocí [title] vložíte název produktu, kolekce nebo článku",
+    "curated_products_collection": "Použije se, když nejsou vybrány žádné produkty. Skryté produkty, například dárkové balení, se přeskočí.",
     "tag_badges": "Produkty a články s odpovídajícím štítkem zobrazí barevnou odznaku, např. „best-seller“ nebo „Nákupní průvodce“. Pravidla se kontrolují postupně a platí první shoda.",
     "tag_badge_label": "Volitelné. Ponechte prázdné pro zobrazení samotného štítku",
     "faq_metafield": "Na stránkách produktu, kolekce a článku pocházejí otázky z metapole custom.faq (seznam položek FAQ). Bloky otázek níže se použijí, když je prázdné.",

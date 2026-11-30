@@ -280,6 +280,7 @@
     "collection_promo_position": "The promo block appears after this many products on the first page",
     "seo_text_source": "Collections use their custom.seo_heading and custom.seo_text metafields, products their description. The text below is the fallback.",
     "faq_heading_title": "Use [title] to insert the product, collection or article title",
+    "curated_products_collection": "Used when no products are picked. Hidden products, such as gift wrap, are skipped.",
     "tag_badges": "Products and articles with a matching tag show a coloured badge, e.g. \"best-seller\" or \"Buying guide\". Rules are checked in order and the first match wins.",
     "tag_badge_label": "Optional. Leave empty to show the tag itself",
     "faq_metafield": "On product, collection and article pages the questions come from the custom.faq metafield (a list of FAQ entries). The question blocks below are used when it is empty.",

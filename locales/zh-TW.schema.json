@@ -1316,6 +1316,7 @@
     "collection_promo_position": "促銷區塊會顯示在第一頁的這麼多件商品之後",
     "seo_text_source": "商品系列使用中繼欄位 custom.seo_heading 和 custom.seo_text，商品使用其說明。下方文字為備用內容。",
     "faq_heading_title": "使用 [title] 插入商品、商品系列或文章標題",
+    "curated_products_collection": "未選擇產品時使用。禮品包裝等隱藏產品會被略過。",
     "tag_badges": "帶有相符標籤的商品和文章會顯示彩色徽章，例如「best-seller」或「選購指南」。規則依序檢查，以第一個相符項目為準。",
     "tag_badge_label": "選填。留空則顯示標籤本身",
     "faq_metafield": "在商品、商品系列和文章頁面上，問題來自中繼欄位 custom.faq（FAQ 項目清單）。空白時使用下方的問題區塊。",
