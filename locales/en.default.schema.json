@@ -279,6 +279,7 @@
     "collection_mobile_sort": "Sort options shown as buttons on mobile, separated by commas: manual, best-selling, title-ascending, title-descending, price-ascending, price-descending, created-ascending, created-descending",
     "collection_promo_position": "The promo block appears after this many products on the first page",
     "seo_text_source": "Collections use their custom.seo_heading and custom.seo_text metafields, products their description. The text below is the fallback.",
+    "product_reviews_source": "Shows the Judge.me review widget for the current product. Requires the Judge.me app with its app embed switched on (Online Store > Themes > Customize > App embeds). You can also add the Judge.me app block below.",
     "faq_heading_title": "Use [title] to insert the product, collection or article title",
     "curated_products_collection": "Used when no products are picked. Hidden products, such as gift wrap, are skipped.",
     "tag_badges": "Products and articles with a matching tag show a coloured badge, e.g. \"best-seller\" or \"Buying guide\". Rules are checked in order and the first match wins.",
@@ -359,6 +360,7 @@
     "subcategories": "Subcategories",
     "collection_products": "Collection products",
     "seo_text": "SEO text",
+    "product_reviews": "Product reviews",
     "collection_promo": "Promo tile",
     "newsletter_signup": "Newsletter signup",
     "faq": "FAQ",
@@ -869,6 +871,7 @@
     "below_media": "Below media"
   },
   "settings": {
+    "show_judgeme_widget": "Show Judge.me review widget",
     "email_address": "Email address",
     "phone_number": "Phone number",
     "opening_hours": "Opening hours",

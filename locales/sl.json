@@ -97,6 +97,7 @@
     "show_submenu": "Prikaži podmeni {{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Naloži več",
     "view_product": "Ogled izdelka",
     "add_to_cart": "Dodaj v košarico",

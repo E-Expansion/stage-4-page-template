@@ -96,6 +96,7 @@
     "show_submenu": "Mostrar submenu de {{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Carregar mais",
     "view_product": "Ver produto",
     "add_to_cart": "Adicionar ao carrinho",

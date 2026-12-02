@@ -116,21 +116,37 @@
     {{ block.shopify_attributes }}
   >
     {% if has_columns %}
-      <button
-        type="button"
-        class="site-nav__link button-unstyled"
-        aria-expanded="false"
-        aria-controls="{{ submenu_id }}"
-        on:click="/toggleSubmenu"
-      >
-        {{ label }}
+      {%- comment -%}
+        Row: category toggle, then (mobile only) a "Shop all" link right beside the name, then
+        the caret. The caret sits outside the button so the link can sit between them; the
+        button's ::after stretches over the row, so the whole row still opens the submenu.
+      {%- endcomment -%}
+      <div class="site-nav__row">
+        <button
+          type="button"
+          class="site-nav__link site-nav__toggle button-unstyled"
+          aria-expanded="false"
+          aria-controls="{{ submenu_id }}"
+          on:click="/toggleSubmenu"
+        >
+          {{ label }}
+        </button>
+        {% if item_url != blank %}
+          <a
+            href="{{ item_url }}"
+            class="site-nav__shop-all"
+          >
+            {{- 'actions.shop_all' | t -}}
+            <span class="visually-hidden"> {{ label }}</span>
+          </a>
+        {% endif %}
         <span
           class="svg-wrapper site-nav__caret"
           aria-hidden="true"
         >
           {{- 'icon-caret.svg' | inline_asset_content -}}
         </span>
-      </button>
+      </div>
 
       <div
         id="{{ submenu_id }}"
@@ -210,8 +226,49 @@
     transition: transform var(--animation-speed) var(--animation-easing);
   }
 
-  .site-nav__link[aria-expanded='true'] .site-nav__caret {
+  .site-nav__item[data-open] .site-nav__caret {
     transform: rotate(180deg);
+  }
+
+  .site-nav__row {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--gap-xs);
+  }
+
+  /* Stretch the toggle over the whole row (caret included); the link sits above it */
+  .site-nav__toggle::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+
+  .site-nav__caret {
+    pointer-events: none;
+  }
+
+  .site-nav__shop-all {
+    position: relative;
+    z-index: 1;
+    display: none;
+    align-items: center;
+    min-height: var(--minimum-touch-target);
+    font-size: var(--font-size--sm);
+    color: var(--color-foreground-muted);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--color-foreground);
+    }
+  }
+
+  @media (hover: hover) and (min-width: 750px) {
+    .site-nav__item:hover > .site-nav__row {
+      opacity: var(--opacity-subdued-text);
+    }
   }
 
   .site-mega__column-heading {
@@ -350,6 +407,33 @@
   }
 
   @media screen and (max-width: 749px) {
+    /* "Shop all" sits beside the category name, so the link under the panel is redundant */
+    .site-nav__row {
+      display: flex;
+      width: 100%;
+      gap: var(--gap-sm);
+    }
+
+    .site-nav__row > .site-nav__toggle {
+      flex: 0 1 auto;
+      width: auto;
+      min-width: 0;
+      white-space: normal;
+    }
+
+    .site-nav__shop-all {
+      display: inline-flex;
+    }
+
+    .site-nav__row > .site-nav__caret {
+      flex-shrink: 0;
+      margin-inline-start: auto;
+    }
+
+    .site-mega__view-all {
+      display: none;
+    }
+
     .site-mega {
       display: none;
       padding-block-end: var(--padding-lg);

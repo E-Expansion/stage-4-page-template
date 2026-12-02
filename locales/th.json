@@ -95,6 +95,7 @@
     "show_submenu": "แสดงเมนูย่อยของ{{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "โหลดเพิ่มเติม",
     "view_product": "ดูสินค้า",
     "add_to_cart": "เพิ่มลงในตะกร้าสินค้า",

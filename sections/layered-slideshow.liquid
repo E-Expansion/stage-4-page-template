@@ -30,7 +30,7 @@
   class="section section--{{ section.settings.section_width }} spacing-style layered-slideshow-section{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}"
   style="{% render 'spacing-padding', settings: section.settings %}"
 >
-  <h2 class="visually-hidden">{{ 'accessibility.slideshow' | t }}</h2>
+  <p class="visually-hidden">{{ 'accessibility.slideshow' | t }}</p>
   <layered-slideshow-component style="--layered-panel-height-mobile: {{ layered_panel_height_mobile }}; --layered-min-height-desktop: {{ layered_min_height_desktop }}">
     <div
       class="layered-slideshow__container"

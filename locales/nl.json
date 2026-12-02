@@ -110,6 +110,7 @@
       "other": "{{ count }} artikelen bekijken"
     },
     "view_all": "Alles bekijken",
+    "shop_all": "Alles shoppen",
     "add": "Toevoegen",
     "choose": "Kiezen",
     "added": "Toegevoegd",

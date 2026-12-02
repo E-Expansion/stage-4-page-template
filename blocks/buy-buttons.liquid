@@ -329,15 +329,15 @@
         aria-labelledby="pickup-dialog-heading-{{ block.id }}"
         data-testid="pickup-location-dialog"
       >
-        <h2
+        <p
           id="pickup-dialog-heading-{{ block.id }}"
           class="visually-hidden"
         >
           {{ 'actions.view_store_information' | t }}
-        </h2>
+        </p>
         <div class="theme-drawer__header pickup-availability__header-container">
           <div class="pickup-availability__column">
-            <h4 class="pickup-location__h4">{{ closest.product.title }}</h4>
+            <p class="pickup-location__h4 h4">{{ closest.product.title }}</p>
             {% unless closest.product.has_only_default_variant %}
               <p class="pickup-location__text-sm">
                 {{ closest.product.selected_or_first_available_variant.title }}

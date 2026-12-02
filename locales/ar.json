@@ -76,6 +76,7 @@
     }
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "تحميل المزيد",
     "view_product": "عرض المنتج",
     "add": "إضافة",

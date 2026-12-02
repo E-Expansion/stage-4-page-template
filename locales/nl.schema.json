@@ -9,6 +9,7 @@
  */
 {
   "names": {
+    "product_reviews": "Productreviews",
     "author_bio": "Auteursbio",
     "featured_article": "Uitgelicht artikel",
     "related_products": "Misschien ook leuk",
@@ -215,6 +216,7 @@
     "disclosures": "Toelichtingen"
   },
   "settings": {
+    "show_judgeme_widget": "Judge.me-reviewwidget tonen",
     "email_address": "E-mailadres",
     "phone_number": "Telefoonnummer",
     "opening_hours": "Openingstijden",
@@ -1273,6 +1275,7 @@
     "disclosures": "Toelichtingen"
   },
   "info": {
+    "product_reviews_source": "Toont de Judge.me-reviewwidget van het huidige product. Vereist de Judge.me-app met de app-embed ingeschakeld (Online Store > Themes > Customize > App embeds). Je kunt ook het Judge.me-app-block hieronder toevoegen.",
     "contact_form_text": "Laat leeg om de inhoud van de pagina zelf te gebruiken.",
     "contact_form_email": "Laat leeg om het afzenderadres van de winkel te gebruiken.",
     "article_cta": "Wordt getoond waar de artikeltekst [cta] bevat. Het metaveld custom.cta gaat voor.",

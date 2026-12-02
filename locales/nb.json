@@ -95,6 +95,7 @@
     "view_disclosure_information_for_product": "Se produktopplysninger for {{ product_title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Last inn flere",
     "view_product": "Se produkt",
     "add_to_cart": "Legg i handlekurv",

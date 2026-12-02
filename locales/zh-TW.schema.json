@@ -9,6 +9,7 @@
  */
 {
   "names": {
+    "product_reviews": "Product reviews",
     "author_bio": "作者簡介",
     "featured_article": "精選文章",
     "related_products": "你可能也會喜歡",
@@ -215,6 +216,7 @@
     "disclosures": "資訊揭露"
   },
   "settings": {
+    "show_judgeme_widget": "Show Judge.me review widget",
     "email_address": "Email address",
     "phone_number": "Phone number",
     "opening_hours": "Opening hours",
@@ -1273,6 +1275,7 @@
     "disclosures": "資訊揭露"
   },
   "info": {
+    "product_reviews_source": "Shows the Judge.me review widget for the current product. Requires the Judge.me app with its app embed switched on (Online Store > Themes > Customize > App embeds). You can also add the Judge.me app block below.",
     "contact_form_text": "Leave empty to use the page's own content.",
     "contact_form_email": "Leave empty to use the store's sender email.",
     "article_cta": "顯示於文章內文包含 [cta] 的位置。中繼欄位 custom.cta 優先。",

@@ -238,4 +238,14 @@
       font-size: var(--font-size--md);
     }
   }
+
+  /* Sold out: keep the label readable instead of the 50% disabled fade from base.css */
+  .sticky-buy .sticky-buy__button:disabled,
+  .sticky-buy .sticky-buy__button:disabled:hover {
+    --button-color: var(--color-primary-button-text);
+    --button-background-color: var(--color-primary-button-background);
+    --button-border-color: var(--color-primary-button-border);
+
+    opacity: 1;
+  }
 {% endstylesheet %}

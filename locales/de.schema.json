@@ -9,6 +9,7 @@
  */
 {
   "names": {
+    "product_reviews": "Product reviews",
     "author_bio": "Autorenbiografie",
     "featured_article": "Hervorgehobener Artikel",
     "related_products": "Das könnte dir gefallen",
@@ -215,6 +216,7 @@
     "disclosures": "Pflichtangaben"
   },
   "settings": {
+    "show_judgeme_widget": "Show Judge.me review widget",
     "email_address": "E-Mail-Adresse",
     "phone_number": "Telefonnummer",
     "opening_hours": "Öffnungszeiten",
@@ -1273,6 +1275,7 @@
     "disclosures": "Pflichtangaben"
   },
   "info": {
+    "product_reviews_source": "Shows the Judge.me review widget for the current product. Requires the Judge.me app with its app embed switched on (Online Store > Themes > Customize > App embeds). You can also add the Judge.me app block below.",
     "contact_form_text": "Leer lassen, um den Inhalt der Seite zu verwenden.",
     "contact_form_email": "Leer lassen, um die Absender-E-Mail des Shops zu verwenden.",
     "article_cta": "Erscheint dort, wo der Artikeltext [cta] enthält. Das Metafeld custom.cta hat Vorrang.",

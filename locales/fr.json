@@ -96,6 +96,7 @@
     "view_disclosure_information_for_product": "Afficher les informations sur le produit {{ product_title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Charger plus",
     "view_product": "Voir le produit",
     "add_to_cart": "Ajouter au panier",

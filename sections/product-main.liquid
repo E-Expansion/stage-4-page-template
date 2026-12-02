@@ -31,6 +31,9 @@
     <div class="product-main__breadcrumbs">
       {% render 'breadcrumbs' %}
     </div>
+  {% else %}
+    {%- # Keep the BreadcrumbList structured data when the visible trail is hidden -%}
+    {% render 'breadcrumbs', show_trail: false %}
   {% endif %}
 
   <div class="product-main__layout{% if section.settings.sticky_info %} product-main__layout--sticky{% endif %}">

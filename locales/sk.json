@@ -97,6 +97,7 @@
     "show_submenu": "Zobraziť podponuku {{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Načítať ďalšie",
     "view_product": "Zobraziť produkt",
     "add_to_cart": "Pridať do košíka",

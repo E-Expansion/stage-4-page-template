@@ -95,6 +95,7 @@
     "show_submenu": "Vis undermenu for {{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Indlæs flere",
     "view_product": "Se produkt",
     "add_to_cart": "Læg i indkøbskurven",

@@ -95,6 +95,7 @@
     "view_disclosure_information_for_product": "Visa produktupplysningar för {{ product_title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Ladda fler",
     "view_product": "Visa produkt",
     "add_to_cart": "Lägg till i varukorgen",

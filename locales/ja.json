@@ -95,6 +95,7 @@
     "show_submenu": "{{ title }} のサブメニューを表示"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "さらに読み込む",
     "view_product": "商品を見る",
     "add_to_cart": "カートに追加",

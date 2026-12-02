@@ -95,6 +95,7 @@
     "show_submenu": "{{ title }} almenü megjelenítése"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Továbbiak betöltése",
     "view_product": "Termék megtekintése",
     "add_to_cart": "Hozzáadás a kosárhoz",

@@ -95,6 +95,7 @@
     "view_disclosure_information_for_product": "{{ product_title }} için bildirim bilgilerini görüntüleyin"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Daha fazla yükle",
     "view_product": "Ürünü görüntüle",
     "add_to_cart": "Sepete ekle",

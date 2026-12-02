@@ -117,6 +117,7 @@
     "view_in_your_space": "View in your space",
     // Button to view complete collection/product list
     "view_all": "View all",
+    "shop_all": "Shop all",
     "more": "More",
     "zoom": "Zoom",
     "zoom_media": "Zoom media {{ index }}",

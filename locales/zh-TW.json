@@ -95,6 +95,7 @@
     "show_submenu": "顯示 {{ title }} 子選單"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "載入更多",
     "view_product": "查看商品",
     "add_to_cart": "加入購物車",

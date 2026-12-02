@@ -95,6 +95,7 @@
     "show_submenu": "Hiển thị menu phụ {{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Tải thêm",
     "view_product": "Xem sản phẩm",
     "add_to_cart": "Thêm vào giỏ hàng",

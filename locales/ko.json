@@ -95,6 +95,7 @@
     "view_disclosure_information_for_product": "{{ product_title }}에 대한 고지 정보 보기"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "더 불러오기",
     "view_product": "제품 보기",
     "add_to_cart": "카트에 추가",

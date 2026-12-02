@@ -9,6 +9,7 @@
  */
 {
   "names": {
+    "product_reviews": "Product reviews",
     "author_bio": "作者简介",
     "featured_article": "精选文章",
     "related_products": "你可能还喜欢",
@@ -215,6 +216,7 @@
     "disclosures": "披露信息"
   },
   "settings": {
+    "show_judgeme_widget": "Show Judge.me review widget",
     "email_address": "Email address",
     "phone_number": "Phone number",
     "opening_hours": "Opening hours",
@@ -1273,6 +1275,7 @@
     "disclosures": "披露信息"
   },
   "info": {
+    "product_reviews_source": "Shows the Judge.me review widget for the current product. Requires the Judge.me app with its app embed switched on (Online Store > Themes > Customize > App embeds). You can also add the Judge.me app block below.",
     "contact_form_text": "Leave empty to use the page's own content.",
     "contact_form_email": "Leave empty to use the store's sender email.",
     "article_cta": "显示在文章正文包含 [cta] 的位置。元字段 custom.cta 优先。",

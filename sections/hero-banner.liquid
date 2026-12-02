@@ -103,7 +103,14 @@
   <div class="hero-banner__body section section--page-width">
     <div class="hero-banner__content">
       {% if heading != blank %}
-        <h2 class="hero-banner__heading">{{ heading }}</h2>
+        {%- # The first section on the homepage carries the page h1 (replaces the old visually-hidden shop-name h1 in the header). -%}
+        {%- liquid
+          assign hero_heading_tag = 'h2'
+          if request.page_type == 'index' and section.index == 1
+            assign hero_heading_tag = 'h1'
+          endif
+        -%}
+        <{{ hero_heading_tag }} class="hero-banner__heading">{{ heading }}</{{ hero_heading_tag }}>
       {% endif %}
 
       {% if section.settings.text != blank %}

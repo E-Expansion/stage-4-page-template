@@ -207,7 +207,7 @@
         on:click="/handleGuideClick"
       >
         <div class="variant-guide__header">
-          <h2 class="variant-guide__title">{{ guide_page.title | escape }}</h2>
+          <p class="variant-guide__title">{{ guide_page.title | escape }}</p>
           <button
             type="button"
             class="variant-guide__close button-unstyled"
@@ -396,6 +396,9 @@
 
   .variant-guide__title {
     margin: 0;
+    font-family: var(--font-h2--family);
+    font-style: var(--font-h2--style);
+    font-weight: var(--font-h2--weight);
     font-size: var(--font-size--lg);
   }
 

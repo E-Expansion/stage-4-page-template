@@ -229,6 +229,7 @@
     "work_quickly_to_ship": "<p>ہم جلد از جلد آپ کا آرڈر شپ کرنے کے لیے تیزی سے کام کریں گے۔ آپ کا آرڈر شپ ہونے کے بعد، آپ کو مزید معلومات کے ساتھ ایک ای میل موصول ہوگی۔ آپ کے مقام کے لحاظ سے ترسیل کے اوقات مختلف ہو سکتے ہیں۔</p>"
   },
   "info": {
+    "product_reviews_source": "Shows the Judge.me review widget for the current product. Requires the Judge.me app with its app embed switched on (Online Store > Themes > Customize > App embeds). You can also add the Judge.me app block below.",
     "contact_form_text": "Leave empty to use the page's own content.",
     "contact_form_email": "Leave empty to use the store's sender email.",
     "article_cta": "جہاں مضمون کے متن میں [cta] ہو وہاں دکھایا جاتا ہے۔ میٹا فیلڈ custom.cta کو ترجیح حاصل ہے۔",
@@ -330,6 +331,7 @@
     "media_type_info": "خصوصیات آپ کے مینو کے لنک سے پُر کی گئی ہیں"
   },
   "names": {
+    "product_reviews": "Product reviews",
     "author_bio": "مصنف کا تعارف",
     "featured_article": "نمایاں مضمون",
     "related_products": "یہ بھی پسند آئے گا",
@@ -817,6 +819,7 @@
     "below_media": "میڈیا کے نیچے"
   },
   "settings": {
+    "show_judgeme_widget": "Show Judge.me review widget",
     "email_address": "Email address",
     "phone_number": "Phone number",
     "opening_hours": "Opening hours",

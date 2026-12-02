@@ -39,6 +39,20 @@
     }
   }
 
+  /* Sold out / unavailable: base.css fades disabled buttons to 50% opacity, which drops the
+     label below WCAG AA contrast on the dark primary background. Keep the label fully opaque
+     and freeze the hover colours so the state still reads as inactive. */
+  .add-to-cart-button:disabled,
+  .add-to-cart-button:disabled:hover {
+    --button-color: var(--color-primary-button-text);
+    --button-background-color: var(--color-primary-button-background);
+    --button-border-color: var(--color-primary-button-border);
+
+    opacity: 1;
+    scale: 1;
+    translate: 0;
+  }
+
   .add-to-cart-button .svg-wrapper .checkmark-burst {
     width: 30px;
     height: 30px;

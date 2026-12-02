@@ -96,6 +96,7 @@
     "view_disclosure_information_for_product": "Vizualizează mențiunile referitoare la produsul {{ product_title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Încarcă mai multe",
     "view_product": "Vezi produsul",
     "add_to_cart": "Adaugă în coș",

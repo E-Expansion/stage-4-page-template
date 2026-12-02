@@ -95,6 +95,7 @@
     "show_submenu": "Näytä kohteen {{ title }} alivalikko"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Lataa lisää",
     "view_product": "Näytä tuote",
     "add_to_cart": "Lisää ostoskoriin",

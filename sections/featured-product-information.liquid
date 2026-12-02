@@ -26,7 +26,7 @@
 {% render 'deferred-media-video-styles' %}
 
 <featured-product-information id="{{ section.id }}">
-  <h2 class="visually-hidden">{{ 'accessibility.featured_product' | t }}</h2>
+  <p class="visually-hidden">{{ 'accessibility.featured_product' | t }}</p>
   {% render 'product-information-content',
     product: section.settings.product,
     section_id: section.id,

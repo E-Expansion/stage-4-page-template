@@ -142,7 +142,7 @@
             }}
           {%- endif -%}
           <div class="cart-disclosure-modal__item-content">
-            <h3 class="cart-disclosure-modal__item-heading">{{ disclosure_item_heading | escape }}</h3>
+            <p class="cart-disclosure-modal__item-heading">{{ disclosure_item_heading | escape }}</p>
             {%- if render_message -%}
               <div class="cart-disclosure-modal__body">
                 {%- if disclosure_content != blank -%}
@@ -246,12 +246,12 @@
           </button>
 
           <div class="cart-disclosure-modal__content">
-            <h2
+            <p
               id="{{ heading_id }}"
               class="cart-disclosure-modal__heading h3"
             >
               {{ 'content.product_disclosures' | t }}
-            </h2>
+            </p>
             <ul class="cart-disclosure-modal__list list-unstyled">
               {{- disclosure_modal_items -}}
             </ul>

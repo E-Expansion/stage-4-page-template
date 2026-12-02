@@ -26,6 +26,9 @@
     {% render 'gap-style', value: section.settings.gap %}
   "
 >
+  {%- # BreadcrumbList JSON-LD is always output; the visible trail follows the setting -%}
+  {% render 'breadcrumbs', show_trail: section.settings.show_breadcrumbs %}
+
   <div class="section-resource-list__content">
     {%- content_for 'blocks' -%}
   </div>
@@ -105,6 +108,12 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_breadcrumbs",
+      "label": "t:settings.show_breadcrumbs",
+      "default": true
+    },
     {
       "type": "header",
       "content": "t:content.cards_layout"

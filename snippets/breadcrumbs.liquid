@@ -7,10 +7,13 @@
   - article: Home / blog / first tag / article
   - search: Home / [parent] / Search results
   - other pages: Home / page title
-  Also outputs BreadcrumbList structured data. The last item is the current page.
+  Always outputs schema.org BreadcrumbList structured data (JSON-LD), also when the visible
+  trail is switched off, so search engines get the page hierarchy on every page type.
+  The last item is the current page.
 
   @param {string} [parent_label] - Extra crumb after Home, e.g. "Shop" on collections
   @param {string} [parent_url] - Link of the extra crumb
+  @param {boolean} [show_trail] - Render the visible trail (default true). false = JSON-LD only
 
   @example
   {% render 'breadcrumbs', parent_label: 'Shop', parent_url: routes.all_products_collection_url %}
@@ -68,6 +71,7 @@
   assign crumb_urls = crumb_urls | split: separator
 %}
 
+{%- unless show_trail == false -%}
 <nav
   class="breadcrumbs"
   aria-label="{{ 'accessibility.breadcrumbs' | t }}"
@@ -93,6 +97,7 @@
     </li>
   </ol>
 </nav>
+{%- endunless -%}
 
 <script type="application/ld+json">
   {
@@ -110,7 +115,8 @@
       {
         "@type": "ListItem",
         "position": {{ crumb_labels.size | plus: 1 }},
-        "name": {{ current_label | json }}
+        "name": {{ current_label | json }},
+        "item": {{ canonical_url | json }}
       }
     ]
   }

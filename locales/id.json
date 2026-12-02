@@ -95,6 +95,7 @@
     "view_disclosure_information_for_product": "Lihat informasi pengungkapan untuk {{ product_title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Muat lebih banyak",
     "view_product": "Lihat produk",
     "add_to_cart": "Tambahkan ke keranjang",

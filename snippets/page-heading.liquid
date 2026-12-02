@@ -7,7 +7,7 @@
   @param {string[]} [badge_tags] - Tags for the badge between title and text, e.g. `article.tags`.
     Not named `tags`: on collection pages Shopify has a global `tags` (all product tags),
     which would fill an omitted parameter and show a badge there.
-  @param {boolean} [show_breadcrumbs] - Show the breadcrumb trail
+  @param {boolean} [show_breadcrumbs] - Show the visible breadcrumb trail (structured data is always output)
   @param {string} [parent_label] - Extra crumb after Home
   @param {string} [parent_url] - Link of the extra crumb
   @param {string} [count] - Short count text, shown on mobile only
@@ -17,9 +17,8 @@
 {%- enddoc -%}
 
 <div class="page-header__inner">
-  {% if show_breadcrumbs %}
-    {% render 'breadcrumbs', parent_label: parent_label, parent_url: parent_url %}
-  {% endif %}
+  {%- # BreadcrumbList JSON-LD is always output; the visible trail follows show_breadcrumbs -%}
+  {% render 'breadcrumbs', parent_label: parent_label, parent_url: parent_url, show_trail: show_breadcrumbs %}
 
   <h1 class="page-header__title">{{ title | escape }}</h1>
 

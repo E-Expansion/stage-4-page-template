@@ -95,6 +95,7 @@
     "show_submenu": "Εμφάνιση υπομενού {{ title }}"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Φόρτωση περισσότερων",
     "view_product": "Προβολή προϊόντος",
     "add_to_cart": "Προσθήκη στο καλάθι",

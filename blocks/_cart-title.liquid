@@ -23,18 +23,21 @@
   style="{% render 'spacing-style', settings: block_settings %}"
   {{ block.shopify_attributes }}
 >
-  <h1 class="{{ block_settings.type_preset | default: 'h2' }}">
-    {%- if cart.empty? or force_empty -%}
-      {{ 'content.your_cart_is_empty' | t }}
-    {%- else -%}
+  {%- comment -%} The empty-cart message is a status, not a heading. {%- endcomment -%}
+  {%- if cart.empty? or force_empty -%}
+    <p class="cart-title__heading {{ block_settings.type_preset | default: 'h2' }}">
+      {{- 'content.your_cart_is_empty' | t -}}
+    </p>
+  {%- else -%}
+    <h1 class="cart-title__heading {{ block_settings.type_preset | default: 'h2' }}">
       {{ block_settings.title }}
       {%- if block_settings.show_count -%}{% render 'cart-bubble' %}{%- endif -%}
-    {%- endif -%}
-  </h1>
+    </h1>
+  {%- endif -%}
 </div>
 
 {% stylesheet %}
-  .cart-title h1 {
+  .cart-title__heading {
     margin-block-end: 0;
     display: inline-flex;
     align-items: center;

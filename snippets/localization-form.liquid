@@ -103,12 +103,12 @@
         </div>
       {% endif %}
       <div class="country-selector-form__wrapper">
-        <h2
+        <p
           class="visually-hidden"
           id="{{ localization_style }}-CountryLabel"
         >
           Country/Region
-        </h2>
+        </p>
         {% if show_country_filter %}
           <div
             id="sr-country-search-results-{{ form_id }}"
@@ -239,12 +239,12 @@
 
     {% if show_language %}
       <div class="language-selector{% if show_country %} language-selector--top-shadow{% else %} language-selector--collapse-space{% endif %}{% if show_country == false and localization_style == 'drawer' %} h5{% endif %}">
-        <h2
+        <p
           class="visually-hidden"
           id="{{ localization_style }}-LanguageLabel"
         >
           {{ 'content.language' | t }}
-        </h2>
+        </p>
         {% if show_country == true %}
           <span class="language-selector__label">{{ 'content.language' | t }}</span>
         {% endif %}

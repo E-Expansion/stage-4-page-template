@@ -97,6 +97,7 @@
     "show_submenu": "Rodyti {{ title }} submeniu"
   },
   "actions": {
+    "shop_all": "Shop all",
     "load_more": "Įkelti daugiau",
     "view_product": "Peržiūrėti produktą",
     "add_to_cart": "Įdėti į krepšelį",
