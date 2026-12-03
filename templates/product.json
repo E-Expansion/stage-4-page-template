@@ -33,7 +33,7 @@
             "description": "",
             "show_guarantee": true,
             "guarantee_text": "Lowest price guarantee: found it cheaper elsewhere within 30 days? We'll match the price.",
-            "guarantee_color": "{{ settings.color_palette.color3 }}"
+            "guarantee_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         },
@@ -43,7 +43,7 @@
             "size_option": "Size",
             "size_guide_page": "size-guide",
             "size_guide_label": "Find your size: size & fit guide",
-            "size_guide_color": "{{ settings.color_palette.color3 }}"
+            "size_guide_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         },
@@ -51,7 +51,7 @@
           "type": "_product-buy",
           "settings": {
             "show_price": true,
-            "button_color": "{{ settings.color_palette.color3 }}",
+            "button_color": "{{ settings.color_palette.foreground }}",
             "installments": 3,
             "installments_provider": "Klarna",
             "note": "30-day money back guarantee"
@@ -75,7 +75,7 @@
           "settings": {
             "one_time_label": "One-time purchase",
             "subscribe_label": "Subscribe & save",
-            "badge_color": "{{ settings.color_palette.color5 }}"
+            "badge_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         },
@@ -83,8 +83,8 @@
           "type": "_product-volume-pricing",
           "settings": {
             "heading": "Buy more, pay less",
-            "accent_color": "{{ settings.color_palette.color3 }}",
-            "badge_color": "{{ settings.color_palette.color5 }}"
+            "accent_color": "{{ settings.color_palette.foreground }}",
+            "badge_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {
             "tier_1": {
@@ -129,7 +129,7 @@
             "description": "Recycled paper, brass seal, no price on the packing slip.",
             "show_note": true,
             "note_placeholder": "Write your note (optional, max. 250 characters)",
-            "accent_color": "{{ settings.color_palette.color3 }}"
+            "accent_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         },
@@ -139,7 +139,7 @@
             "threshold": 220,
             "message": "[amount] away from a free gift with your order.",
             "success_message": "You've unlocked a free gift with your order!",
-            "accent_color": "{{ settings.color_palette.color3 }}"
+            "accent_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         },
@@ -225,7 +225,7 @@
         "tabs": {
           "type": "_product-tabs",
           "settings": {
-            "accent_color": "{{ settings.color_palette.color5 }}"
+            "accent_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {
             "benefits": {
@@ -307,7 +307,7 @@
         "sticky_show_sold": true,
         "sticky_show_stock": true,
         "sticky_in_stock_note": "ships today",
-        "sticky_button_color": "{{ settings.color_palette.color3 }}",
+        "sticky_button_color": "{{ settings.color_palette.foreground }}",
         "sticky_info": true,
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
@@ -322,7 +322,7 @@
         "max_products": 2,
         "discount_percent": 10,
         "button_color": "{{ settings.color_palette.color1 }}",
-        "badge_color": "{{ settings.color_palette.color5 }}",
+        "badge_color": "{{ settings.color_palette.foreground }}",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
         "padding-block-start": 24,

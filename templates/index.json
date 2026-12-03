@@ -28,7 +28,7 @@
         "overlay_color": "{{ settings.color_palette.foreground }}",
         "overlay_opacity": 60,
         "background_color": "{{ settings.color_palette.background }}",
-        "button_color": "{{ settings.color_palette.color3 }}"
+        "button_color": "{{ settings.color_palette.foreground }}"
       }
     },
     "usp_bar": {
@@ -161,7 +161,7 @@
         "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "link_color": "{{ settings.color_palette.color3 }}",
+        "link_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 48,
         "padding-block-end": 48
       }
@@ -264,7 +264,7 @@
         "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "link_color": "{{ settings.color_palette.color3 }}",
+        "link_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 48,
         "padding-block-end": 48
       }
@@ -348,7 +348,7 @@
         "columns": 4,
         "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background }}",
-        "link_color": "{{ settings.color_palette.color3 }}",
+        "link_color": "{{ settings.color_palette.foreground }}",
         "handle_color": "{{ settings.color_palette.background }}",
         "overlay_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 48,
@@ -398,7 +398,7 @@
         "mobile_image_ratio": "4 / 3",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "link_color": "{{ settings.color_palette.color3 }}",
+        "link_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 48,
         "padding-block-end": 48
       }
@@ -469,7 +469,7 @@
         "align_with_grid": false,
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "link_color": "{{ settings.color_palette.color3 }}",
+        "link_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 48,
         "padding-block-end": 48
       }
@@ -487,7 +487,7 @@
         "download_label": "Download the guide now",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "button_color": "{{ settings.color_palette.color3 }}",
+        "button_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 48,
         "padding-block-end": 48
       }

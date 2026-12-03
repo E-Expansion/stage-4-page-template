@@ -49,7 +49,7 @@
         "blog-post-content": {
           "type": "_blog-post-content",
           "settings": {
-            "button_color": "{{ settings.color_palette.color3 }}",
+            "button_color": "{{ settings.color_palette.foreground }}",
             "cta_heading": "Still not sure? Compare all three sizes",
             "cta_text": "Side-by-side measurements, weights and what fits in each.",
             "cta_link_label": "Shop everyday carry",
@@ -83,7 +83,7 @@
         "gap": 16,
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "accent_color": "{{ settings.color_palette.color3 }}",
+        "accent_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 24,
         "padding-block-end": 48
       }

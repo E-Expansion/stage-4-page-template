@@ -44,7 +44,6 @@
     },
     "products": {
       "type": "collection-filters",
-      "blocks": {},
       "settings": {
         "products_per_page": 8,
         "columns": 3,
@@ -54,11 +53,10 @@
         "mobile_sort_options": "manual, created-descending, price-ascending, price-descending",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "accent_color": "{{ settings.color_palette.color3 }}",
+        "accent_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 16,
         "padding-block-end": 48
-      },
-      "block_order": []
+      }
     }
   },
   "order": [

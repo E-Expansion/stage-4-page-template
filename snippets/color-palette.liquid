@@ -35,6 +35,9 @@
   capture effective_primary_button_hover_background
     render 'util-palette-hover-shift', color: settings.palette_primary_button_background
   endcapture
+  if settings.palette_primary_button_hover_background != blank
+    assign effective_primary_button_hover_background = settings.palette_primary_button_hover_background
+  endif
   if settings.palette_primary_button_background.alpha == 1
     assign primary_hover_background_has_alpha = false
   else

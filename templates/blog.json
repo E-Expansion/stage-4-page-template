@@ -30,7 +30,7 @@
         "show_updated": true,
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "link_color": "{{ settings.color_palette.color3 }}",
+        "link_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 0,
         "padding-block-end": 48
       }
@@ -64,7 +64,7 @@
         "download_label": "Download the guide now",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
-        "button_color": "{{ settings.color_palette.color3 }}",
+        "button_color": "{{ settings.color_palette.foreground }}",
         "padding-block-start": 0,
         "padding-block-end": 48
       }

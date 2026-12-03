@@ -1428,6 +1428,12 @@
         "alpha": true
       },
       {
+        "type": "color",
+        "id": "palette_primary_button_hover_background",
+        "label": "t:settings.hover_background",
+        "alpha": true
+      },
+      {
         "type": "range",
         "id": "primary_button_border_width",
         "min": 0,

@@ -9,7 +9,7 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/ATELIER.png",
+    "logo": "shopify://shop_images/logo_Spikes_Sparrow_Black_Transparent.svg",
     "logo_height": 20,
     "logo_height_mobile": 14,
     "favicon": "shopify://shop_images/favicon.png",
@@ -117,7 +117,9 @@
     "type_font_button_primary": "accent",
     "type_font_button_secondary": "accent",
     "button_text_case_primary": "uppercase",
-    "button_text_case_secondary": "uppercase"
+    "button_text_case_secondary": "uppercase",
+    "logo_inverse": "shopify://shop_images/logo_2_Spikes_Sparrow_White_Transparent.svg",
+    "palette_primary_button_hover_background": "#403434"
   },
   "presets": {
     "Horizon": {
