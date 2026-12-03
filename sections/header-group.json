@@ -82,9 +82,9 @@
         "nav_tassen": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "leren-tassen",
+            "collection": "",
             "label": "Tassen",
-            "link": ""
+            "link": "shopify://collections/leren-tassen"
           },
           "blocks": {
             "tassen_c1": {
@@ -151,9 +151,9 @@
         "nav_kleine_tassen": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "hippe-kleine-tasjes",
+            "collection": "",
             "label": "Kleine tassen",
-            "link": ""
+            "link": "shopify://collections/hippe-kleine-tasjes"
           },
           "blocks": {
             "kleine_tassen_c1": {
@@ -220,9 +220,9 @@
         "nav_laptoptassen": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "leren-laptoptassen",
+            "collection": "",
             "label": "Laptoptassen",
-            "link": ""
+            "link": "shopify://collections/leren-laptoptassen"
           },
           "blocks": {
             "laptoptassen_c1": {
@@ -298,9 +298,9 @@
         "nav_reistassen": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "leren-reistassen",
+            "collection": "",
             "label": "Reistassen",
-            "link": ""
+            "link": "shopify://collections/leren-reistassen"
           },
           "blocks": {
             "reistassen_c1": {
@@ -358,9 +358,9 @@
         "nav_rugzakken": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "leren-rugzakken",
+            "collection": "",
             "label": "Rugzakken",
-            "link": ""
+            "link": "shopify://collections/leren-rugzakken"
           },
           "blocks": {
             "rugzakken_c1": {
@@ -400,9 +400,9 @@
         "nav_portemonnees": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "leren-portemonnees",
+            "collection": "",
             "label": "Portemonnees",
-            "link": ""
+            "link": "shopify://collections/leren-portemonnees"
           },
           "blocks": {
             "portemonnees_c1": {

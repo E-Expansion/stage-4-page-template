@@ -88,52 +88,72 @@
     "category_selector": {
       "type": "category-selector",
       "blocks": {
-        "card_everyday_carry": {
+        "card_tassen": {
           "type": "_category-card",
           "settings": {
-            "collection": "everyday-carry",
-            "image": "shopify://shop_images/Gemini_Generated_Image__2.jpg",
-            "title": ""
+            "collection": "leren-tassen",
+            "image": "",
+            "title": "Tassen"
           },
           "blocks": {}
         },
-        "card_small_goods": {
+        "card_kleine_tassen": {
           "type": "_category-card",
           "settings": {
-            "collection": "small-goods",
-            "image": "shopify://shop_images/Gemini_Generated_Image__3.jpg",
-            "title": ""
+            "collection": "hippe-kleine-tasjes",
+            "image": "",
+            "title": "Kleine tassen"
           },
           "blocks": {}
         },
-        "card_travel": {
+        "card_laptoptassen": {
           "type": "_category-card",
           "settings": {
-            "collection": "travel",
-            "image": "shopify://shop_images/Gemini_Generated_Image__1.jpg",
-            "title": ""
+            "collection": "leren-laptoptassen",
+            "image": "",
+            "title": "Laptoptassen"
           },
           "blocks": {}
         },
-        "card_refill_care": {
+        "card_reistassen": {
           "type": "_category-card",
           "settings": {
-            "collection": "refill-care",
-            "image": "shopify://shop_images/Gemini_Generated_Image.jpg",
-            "title": ""
+            "collection": "leren-reistassen",
+            "image": "",
+            "title": "Reistassen"
+          },
+          "blocks": {}
+        },
+        "card_rugzakken": {
+          "type": "_category-card",
+          "settings": {
+            "collection": "leren-rugzakken",
+            "image": "",
+            "title": "Rugzakken"
+          },
+          "blocks": {}
+        },
+        "card_portemonnees": {
+          "type": "_category-card",
+          "settings": {
+            "collection": "leren-portemonnees",
+            "image": "",
+            "title": "Portemonnees"
           },
           "blocks": {}
         }
       },
       "block_order": [
-        "card_everyday_carry",
-        "card_small_goods",
-        "card_travel",
-        "card_refill_care"
+        "card_tassen",
+        "card_kleine_tassen",
+        "card_laptoptassen",
+        "card_reistassen",
+        "card_rugzakken",
+        "card_portemonnees"
       ],
       "settings": {
         "heading": "Start with a category",
-        "text": "<p>Four curated groups, not the full catalogue.</p>",
+        "text": "<p>Six categories, from everyday shoppers to card holders.</p>",
         "link_label": "View all products",
         "link_label_mobile": "View all",
         "link": "shopify://collections/all",
