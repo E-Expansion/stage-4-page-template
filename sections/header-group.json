@@ -55,485 +55,13 @@
     "header_section": {
       "type": "header",
       "blocks": {
-        "nav_everyday_carry": {
+        "nav_shop_all": {
           "type": "_header-nav-item",
           "settings": {
-            "collection": "everyday-carry",
-            "label": "Everyday Carry",
-            "link": ""
+            "label": "Shop all",
+            "link": "shopify://collections/all"
           },
-          "blocks": {
-            "everyday_carry_c1": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Wallets",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "everyday_carry_c1_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Bifold wallets",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "everyday_carry_c1_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Card holders",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "everyday_carry_c1_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Coin pouches",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "everyday_carry_c1_l1",
-                "everyday_carry_c1_l2",
-                "everyday_carry_c1_l3"
-              ]
-            },
-            "everyday_carry_c2": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Keys",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "everyday_carry_c2_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Key rings",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "everyday_carry_c2_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Key organizers",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "everyday_carry_c2_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Lanyards",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "everyday_carry_c2_l1",
-                "everyday_carry_c2_l2",
-                "everyday_carry_c2_l3"
-              ]
-            },
-            "everyday_carry_c3": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Essentials",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "everyday_carry_c3_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Pens",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "everyday_carry_c3_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Notebooks",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "everyday_carry_c3_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Phone cases",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "everyday_carry_c3_l1",
-                "everyday_carry_c3_l2",
-                "everyday_carry_c3_l3"
-              ]
-            }
-          },
-          "block_order": [
-            "everyday_carry_c1",
-            "everyday_carry_c2",
-            "everyday_carry_c3"
-          ]
-        },
-        "nav_small_goods": {
-          "type": "_header-nav-item",
-          "settings": {
-            "collection": "small-goods",
-            "label": "Small Goods",
-            "link": ""
-          },
-          "blocks": {
-            "small_goods_c1": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Desk",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "small_goods_c1_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Desk trays",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "small_goods_c1_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Cable organizers",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "small_goods_c1_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Coasters",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "small_goods_c1_l1",
-                "small_goods_c1_l2",
-                "small_goods_c1_l3"
-              ]
-            },
-            "small_goods_c2": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Home",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "small_goods_c2_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Catchalls",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "small_goods_c2_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Candles",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "small_goods_c2_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Storage boxes",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "small_goods_c2_l1",
-                "small_goods_c2_l2",
-                "small_goods_c2_l3"
-              ]
-            },
-            "small_goods_c3": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Gifts",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "small_goods_c3_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Gift sets",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "small_goods_c3_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Gift cards",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "small_goods_c3_l1",
-                "small_goods_c3_l2"
-              ]
-            }
-          },
-          "block_order": [
-            "small_goods_c1",
-            "small_goods_c2",
-            "small_goods_c3"
-          ]
-        },
-        "nav_travel": {
-          "type": "_header-nav-item",
-          "settings": {
-            "collection": "travel",
-            "label": "Travel",
-            "link": ""
-          },
-          "blocks": {
-            "travel_c1": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Bags",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "travel_c1_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Weekenders",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "travel_c1_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Totes",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "travel_c1_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Backpacks",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "travel_c1_l1",
-                "travel_c1_l2",
-                "travel_c1_l3"
-              ]
-            },
-            "travel_c2": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Organizers",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "travel_c2_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Passport holders",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "travel_c2_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Packing cubes",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "travel_c2_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Toiletry bags",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "travel_c2_l1",
-                "travel_c2_l2",
-                "travel_c2_l3"
-              ]
-            },
-            "travel_c3": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Accessories",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "travel_c3_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Luggage tags",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "travel_c3_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Travel wallets",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "travel_c3_l1",
-                "travel_c3_l2"
-              ]
-            }
-          },
-          "block_order": [
-            "travel_c1",
-            "travel_c2",
-            "travel_c3"
-          ]
-        },
-        "nav_refill_care": {
-          "type": "_header-nav-item",
-          "settings": {
-            "collection": "refill-care",
-            "label": "Refill & Care",
-            "link": ""
-          },
-          "blocks": {
-            "refill_care_c1": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Care",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "refill_care_c1_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Leather balm",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "refill_care_c1_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Cleaning kits",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "refill_care_c1_l3": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Brushes",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "refill_care_c1_l1",
-                "refill_care_c1_l2",
-                "refill_care_c1_l3"
-              ]
-            },
-            "refill_care_c2": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Refills",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "refill_care_c2_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Ink refills",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "refill_care_c2_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Notebook refills",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "refill_care_c2_l1",
-                "refill_care_c2_l2"
-              ]
-            },
-            "refill_care_c3": {
-              "type": "_header-mega-column",
-              "settings": {
-                "heading": "Service",
-                "link": "shopify://collections/all"
-              },
-              "blocks": {
-                "refill_care_c3_l1": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Repair service",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                },
-                "refill_care_c3_l2": {
-                  "type": "_header-mega-link",
-                  "settings": {
-                    "label": "Care guide",
-                    "link": "shopify://collections/all"
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "refill_care_c3_l1",
-                "refill_care_c3_l2"
-              ]
-            }
-          },
-          "block_order": [
-            "refill_care_c1",
-            "refill_care_c2",
-            "refill_care_c3"
-          ]
+          "blocks": {}
         },
         "utility_journal": {
           "type": "_header-utility-link",
@@ -551,21 +79,375 @@
           },
           "blocks": {}
         },
-        "nav_shop_all": {
+        "nav_tassen": {
           "type": "_header-nav-item",
           "settings": {
-            "label": "Shop all",
-            "link": "shopify://collections/all"
+            "collection": "leren-tassen",
+            "label": "Tassen",
+            "link": ""
           },
-          "blocks": {}
+          "blocks": {
+            "tassen_c1": {
+              "type": "_header-mega-column",
+              "settings": {
+                "heading": "Tassen",
+                "link": "shopify://collections/leren-tassen"
+              },
+              "blocks": {
+                "tassen_c1_l1": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Crossbodytassen",
+                    "link": "shopify://collections/leren-crossbodytassen"
+                  },
+                  "blocks": {}
+                },
+                "tassen_c1_l2": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Schoudertassen",
+                    "link": "shopify://collections/leren-schoudertassen"
+                  },
+                  "blocks": {}
+                },
+                "tassen_c1_l3": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Handtassen",
+                    "link": "shopify://collections/leren-handtassen"
+                  },
+                  "blocks": {}
+                },
+                "tassen_c1_l4": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Shoppers",
+                    "link": "shopify://collections/leren-shopper"
+                  },
+                  "blocks": {}
+                },
+                "tassen_c1_l5": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Hobo tassen",
+                    "link": "shopify://collections/leren-hobo-tassen"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "tassen_c1_l1",
+                "tassen_c1_l2",
+                "tassen_c1_l3",
+                "tassen_c1_l4",
+                "tassen_c1_l5"
+              ]
+            }
+          },
+          "block_order": [
+            "tassen_c1"
+          ]
+        },
+        "nav_kleine_tassen": {
+          "type": "_header-nav-item",
+          "settings": {
+            "collection": "hippe-kleine-tasjes",
+            "label": "Kleine tassen",
+            "link": ""
+          },
+          "blocks": {
+            "kleine_tassen_c1": {
+              "type": "_header-mega-column",
+              "settings": {
+                "heading": "Kleine tassen",
+                "link": "shopify://collections/hippe-kleine-tasjes"
+              },
+              "blocks": {
+                "kleine_tassen_c1_l1": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Clutches",
+                    "link": "shopify://collections/leren-clutches"
+                  },
+                  "blocks": {}
+                },
+                "kleine_tassen_c1_l2": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Heuptassen",
+                    "link": "shopify://collections/leren-heuptassen"
+                  },
+                  "blocks": {}
+                },
+                "kleine_tassen_c1_l3": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Slingbags",
+                    "link": "shopify://collections/leren-sling-bags"
+                  },
+                  "blocks": {}
+                },
+                "kleine_tassen_c1_l4": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Polstasjes",
+                    "link": "shopify://collections/leren-polstasjes"
+                  },
+                  "blocks": {}
+                },
+                "kleine_tassen_c1_l5": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Telefoontasjes",
+                    "link": "shopify://collections/leren-telefoontasjes"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "kleine_tassen_c1_l1",
+                "kleine_tassen_c1_l2",
+                "kleine_tassen_c1_l3",
+                "kleine_tassen_c1_l4",
+                "kleine_tassen_c1_l5"
+              ]
+            }
+          },
+          "block_order": [
+            "kleine_tassen_c1"
+          ]
+        },
+        "nav_laptoptassen": {
+          "type": "_header-nav-item",
+          "settings": {
+            "collection": "leren-laptoptassen",
+            "label": "Laptoptassen",
+            "link": ""
+          },
+          "blocks": {
+            "laptoptassen_c1": {
+              "type": "_header-mega-column",
+              "settings": {
+                "heading": "Laptoptassen",
+                "link": "shopify://collections/leren-laptoptassen"
+              },
+              "blocks": {
+                "laptoptassen_c1_l1": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Laptoprugzakken",
+                    "link": "shopify://collections/leren-laptoprugzakken"
+                  },
+                  "blocks": {}
+                },
+                "laptoptassen_c1_l2": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Laptop schoudertassen",
+                    "link": "shopify://collections/laptop-schoudertassen"
+                  },
+                  "blocks": {}
+                },
+                "laptoptassen_c1_l3": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Handtassen met laptopvak",
+                    "link": "shopify://collections/handtas-met-laptopvak"
+                  },
+                  "blocks": {}
+                },
+                "laptoptassen_c1_l4": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Laptop sleeves",
+                    "link": "shopify://collections/leren-laptop-sleeves"
+                  },
+                  "blocks": {}
+                },
+                "laptoptassen_c1_l5": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Aktetassen",
+                    "link": "shopify://collections/leren-aktetassen"
+                  },
+                  "blocks": {}
+                },
+                "laptoptassen_c1_l6": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Werktassen",
+                    "link": "shopify://collections/leren-werktassen"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "laptoptassen_c1_l1",
+                "laptoptassen_c1_l2",
+                "laptoptassen_c1_l3",
+                "laptoptassen_c1_l4",
+                "laptoptassen_c1_l5",
+                "laptoptassen_c1_l6"
+              ]
+            }
+          },
+          "block_order": [
+            "laptoptassen_c1"
+          ]
+        },
+        "nav_reistassen": {
+          "type": "_header-nav-item",
+          "settings": {
+            "collection": "leren-reistassen",
+            "label": "Reistassen",
+            "link": ""
+          },
+          "blocks": {
+            "reistassen_c1": {
+              "type": "_header-mega-column",
+              "settings": {
+                "heading": "Reistassen",
+                "link": "shopify://collections/leren-reistassen"
+              },
+              "blocks": {
+                "reistassen_c1_l1": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Weekendtassen",
+                    "link": "shopify://collections/leren-weekendtassen"
+                  },
+                  "blocks": {}
+                },
+                "reistassen_c1_l2": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Handbagagetassen",
+                    "link": "shopify://collections/leren-handbagage-tassen"
+                  },
+                  "blocks": {}
+                },
+                "reistassen_c1_l3": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Toilettassen",
+                    "link": "shopify://collections/leren-toilettassen"
+                  },
+                  "blocks": {}
+                },
+                "reistassen_c1_l4": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Sporttassen",
+                    "link": "shopify://collections/leren-sporttas"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "reistassen_c1_l1",
+                "reistassen_c1_l2",
+                "reistassen_c1_l3",
+                "reistassen_c1_l4"
+              ]
+            }
+          },
+          "block_order": [
+            "reistassen_c1"
+          ]
+        },
+        "nav_rugzakken": {
+          "type": "_header-nav-item",
+          "settings": {
+            "collection": "leren-rugzakken",
+            "label": "Rugzakken",
+            "link": ""
+          },
+          "blocks": {
+            "rugzakken_c1": {
+              "type": "_header-mega-column",
+              "settings": {
+                "heading": "Rugzakken",
+                "link": "shopify://collections/leren-rugzakken"
+              },
+              "blocks": {
+                "rugzakken_c1_l1": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Kleine rugzakken",
+                    "link": "shopify://collections/kleine-rugzakken"
+                  },
+                  "blocks": {}
+                },
+                "rugzakken_c1_l2": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Reis rugzakken",
+                    "link": "shopify://collections/leren-reisrugzakken"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "rugzakken_c1_l1",
+                "rugzakken_c1_l2"
+              ]
+            }
+          },
+          "block_order": [
+            "rugzakken_c1"
+          ]
+        },
+        "nav_portemonnees": {
+          "type": "_header-nav-item",
+          "settings": {
+            "collection": "leren-portemonnees",
+            "label": "Portemonnees",
+            "link": ""
+          },
+          "blocks": {
+            "portemonnees_c1": {
+              "type": "_header-mega-column",
+              "settings": {
+                "heading": "Portemonnees",
+                "link": "shopify://collections/leren-portemonnees"
+              },
+              "blocks": {
+                "portemonnees_c1_l1": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Pasjeshouders",
+                    "link": "shopify://collections/leren-pasjeshouders"
+                  },
+                  "blocks": {}
+                },
+                "portemonnees_c1_l2": {
+                  "type": "_header-mega-link",
+                  "settings": {
+                    "label": "Sleuteletuis",
+                    "link": "shopify://collections/leren-sleuteletuis"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "portemonnees_c1_l1",
+                "portemonnees_c1_l2"
+              ]
+            }
+          },
+          "block_order": [
+            "portemonnees_c1"
+          ]
         }
       },
       "block_order": [
         "nav_shop_all",
-        "nav_everyday_carry",
-        "nav_small_goods",
-        "nav_travel",
-        "nav_refill_care",
+        "nav_tassen",
+        "nav_kleine_tassen",
+        "nav_laptoptassen",
+        "nav_reistassen",
+        "nav_rugzakken",
+        "nav_portemonnees",
         "utility_journal",
         "utility_contact"
       ],
