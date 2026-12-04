@@ -23,7 +23,7 @@
             "show_rating": true,
             "show_sold_this_week": true,
             "show_stock": true,
-            "in_stock_note": "ships today"
+            "in_stock_note": "vandaag verzonden"
           },
           "blocks": {}
         },
@@ -32,7 +32,7 @@
           "settings": {
             "description": "",
             "show_guarantee": true,
-            "guarantee_text": "Lowest price guarantee: found it cheaper elsewhere within 30 days? We'll match the price.",
+            "guarantee_text": "Eerlijke prijs, het hele jaar door. Daarom hebben we zelden acties.",
             "guarantee_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
@@ -42,7 +42,7 @@
           "settings": {
             "size_option": "Size",
             "size_guide_page": "maatgids",
-            "size_guide_label": "Find your size: size & fit guide",
+            "size_guide_label": "Welke tas past bij mij?",
             "size_guide_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
@@ -54,18 +54,18 @@
             "button_color": "{{ settings.color_palette.foreground }}",
             "installments": 3,
             "installments_provider": "Klarna",
-            "note": "30-day money back guarantee"
+            "note": "14 dagen bedenktijd · Gratis retour"
           },
           "blocks": {}
         },
         "back_in_stock": {
           "type": "_product-back-in-stock",
           "settings": {
-            "heading": "Notify me when back in stock",
-            "text": "Leave your email and we'll let you know the moment this item is available again. No spam, unsubscribe any time.",
-            "placeholder": "your@email.com",
-            "button_label": "Notify me",
-            "success_text": "Thanks! We'll email you as soon as it's back in stock.",
+            "heading": "Laat het me weten als hij terug is",
+            "text": "Laat je e-mailadres achter, dan krijg je bericht zodra dit artikel weer op voorraad is.",
+            "placeholder": "jouw@email.nl",
+            "button_label": "Houd me op de hoogte",
+            "success_text": "Bedankt! We mailen je zodra hij weer op voorraad is.",
             "button_color": "{{ settings.color_palette.color1 }}"
           },
           "blocks": {}
@@ -73,8 +73,8 @@
         "purchase_options": {
           "type": "_product-purchase-options",
           "settings": {
-            "one_time_label": "One-time purchase",
-            "subscribe_label": "Subscribe & save",
+            "one_time_label": "Eenmalige aankoop",
+            "subscribe_label": "Abonneren en besparen",
             "badge_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
@@ -82,7 +82,7 @@
         "volume_pricing": {
           "type": "_product-volume-pricing",
           "settings": {
-            "heading": "Buy more, pay less",
+            "heading": "Meer kopen, minder betalen",
             "accent_color": "{{ settings.color_palette.foreground }}",
             "badge_color": "{{ settings.color_palette.foreground }}"
           },
@@ -90,7 +90,7 @@
             "tier_1": {
               "type": "_volume-tier",
               "settings": {
-                "label": "One Item",
+                "label": "Eén stuk",
                 "quantity": 1,
                 "discount": 0
               },
@@ -99,7 +99,7 @@
             "tier_2": {
               "type": "_volume-tier",
               "settings": {
-                "label": "Two, mix any colour or size",
+                "label": "Twee stuks, mix kleuren",
                 "quantity": 2,
                 "discount": 7
               },
@@ -108,7 +108,7 @@
             "tier_3": {
               "type": "_volume-tier",
               "settings": {
-                "label": "Three or more",
+                "label": "Drie of meer",
                 "quantity": 3,
                 "discount": 13
               },
@@ -125,10 +125,10 @@
           "type": "_product-gift-wrap",
           "settings": {
             "gift_wrap_product": "gift-wrap",
-            "label": "Add gift wrap and a handwritten note",
-            "description": "Recycled paper, brass seal, no price on the packing slip.",
+            "label": "Voeg een cadeauverpakking toe",
+            "description": "Zonder prijs op de pakbon",
             "show_note": true,
-            "note_placeholder": "Write your note (optional, max. 250 characters)",
+            "note_placeholder": "Schrijf een persoonlijke boodschap (optioneel, max. 250 tekens)",
             "accent_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
@@ -137,8 +137,8 @@
           "type": "_product-free-gift",
           "settings": {
             "threshold": 220,
-            "message": "[amount] away from a free gift with your order.",
-            "success_message": "You've unlocked a free gift with your order!",
+            "message": "Nog [amount] tot een gratis cadeau bij je bestelling.",
+            "success_message": "Je krijgt een gratis cadeau bij je bestelling!",
             "accent_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
@@ -151,7 +151,7 @@
               "type": "_usp-item",
               "settings": {
                 "icon": "tools",
-                "title": "5-year repair guarantee",
+                "title": "2 jaar garantie",
                 "text": ""
               },
               "blocks": {}
@@ -160,7 +160,7 @@
               "type": "_usp-item",
               "settings": {
                 "icon": "shield",
-                "title": "Secure checkout, PCI-compliant",
+                "title": "Veilig betalen",
                 "text": ""
               },
               "blocks": {}
@@ -169,7 +169,7 @@
               "type": "_usp-item",
               "settings": {
                 "icon": "return",
-                "title": "Free returns, prepaid label",
+                "title": "Gratis retour binnen 14 dagen",
                 "text": ""
               },
               "blocks": {}
@@ -178,9 +178,9 @@
               "type": "_usp-delivery",
               "settings": {
                 "icon": "truck",
-                "label": "Delivery",
-                "min_days": 2,
-                "max_days": 4,
+                "label": "Levering",
+                "min_days": 1,
+                "max_days": 2,
                 "working_days": true
               },
               "blocks": {}
@@ -189,7 +189,7 @@
               "type": "_usp-item",
               "settings": {
                 "icon": "stopwatch",
-                "title": "Delivered too late? Get shipping back.",
+                "title": "Ook na de garantie repareren we graag",
                 "text": ""
               },
               "blocks": {}
@@ -206,10 +206,10 @@
         "shipping_countdown": {
           "type": "_product-shipping-countdown",
           "settings": {
-            "heading": "Same-day shipping",
-            "text": "Complete your order before the timer runs out.",
-            "status_text": "Order in time and it ships today",
-            "cutoff_hour": 16,
+            "heading": "Vandaag verzonden",
+            "text": "Bestel binnen de tijd en je pakket gaat vandaag nog de deur uit.",
+            "status_text": "Op tijd besteld, vandaag verzonden",
+            "cutoff_hour": 15,
             "cutoff_minute": 0,
             "ship_monday": true,
             "ship_tuesday": true,
@@ -231,7 +231,7 @@
             "benefits": {
               "type": "_product-tab",
               "settings": {
-                "title": "Benefits",
+                "title": "Voordelen",
                 "heading": "{{ product.metafields.custom.tab_benefits_heading.value }}",
                 "content": "",
                 "metafield_key": "tab_benefits",
@@ -242,7 +242,7 @@
             "compare": {
               "type": "_product-tab",
               "settings": {
-                "title": "Compare",
+                "title": "Vergelijken",
                 "heading": "{{ product.metafields.custom.tab_compare_heading.value }}",
                 "content": "",
                 "metafield_key": "tab_compare",
@@ -253,7 +253,7 @@
             "sustainability": {
               "type": "_product-tab",
               "settings": {
-                "title": "Sustainability",
+                "title": "Duurzaamheid",
                 "heading": "{{ product.metafields.custom.tab_sustainability_heading.value }}",
                 "content": "",
                 "metafield_key": "tab_sustainability",
@@ -272,10 +272,10 @@
           "type": "_product-certificate",
           "settings": {
             "image": "shopify://shop_images/certificate.png",
-            "heading": "Responsibly sourced leather",
-            "text": "<p>Made with leather from a tannery audited for environmental performance and responsible production practices.</p>",
-            "link_label": "Read more",
-            "link": "https://www.leatherworkinggroup.com/",
+            "heading": "Verantwoord leer",
+            "text": "<p>Spikes &amp; Sparrow is lid van de Leather Working Group en gebruikt alleen huiden die een bijproduct zijn van de vlees- en zuivelindustrie.</p>",
+            "link_label": "Lees meer over ons leer",
+            "link": "shopify://pages/ons-leer",
             "background_color": ""
           },
           "blocks": {}
@@ -306,7 +306,7 @@
         "sticky_show_rating": true,
         "sticky_show_sold": true,
         "sticky_show_stock": true,
-        "sticky_in_stock_note": "ships today",
+        "sticky_in_stock_note": "vandaag verzonden",
         "sticky_button_color": "{{ settings.color_palette.foreground }}",
         "sticky_info": true,
         "background_color": "{{ settings.color_palette.background }}",
@@ -318,7 +318,7 @@
     "bundle": {
       "type": "product-bundle",
       "settings": {
-        "heading": "Frequently bought together",
+        "heading": "Vaak samen gekocht",
         "max_products": 2,
         "discount_percent": 10,
         "button_color": "{{ settings.color_palette.color1 }}",
@@ -333,7 +333,7 @@
       "type": "product-reviews",
       "settings": {
         "show_judgeme_widget": true,
-        "heading": "",
+        "heading": "Wat klanten zeggen",
         "align_with_grid": false,
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 32,
@@ -343,7 +343,7 @@
     "seo_text": {
       "type": "seo-text",
       "settings": {
-        "heading": "About [title]",
+        "heading": "Over de [title]",
         "text": "",
         "align_with_grid": false,
         "background_color": "{{ settings.color_palette.background }}",
@@ -358,8 +358,8 @@
         "faq_delivery": {
           "type": "_faq-item",
           "settings": {
-            "question": "How long does delivery take?",
-            "answer": "<p>Orders placed before 15:00 on a working day leave the workshop the same day. Within the Netherlands and Belgium they usually arrive in 1–2 working days, elsewhere in the EU in 2–5.</p>",
+            "question": "Hoe snel wordt mijn bestelling geleverd?",
+            "answer": "<p>Bestel je op een werkdag vóór 15.00 uur, dan heb je je pakket in Nederland en België meestal de volgende werkdag in huis. Naar Duitsland duurt het 2 werkdagen, naar Frankrijk en Ierland 4 tot 5 werkdagen.</p>",
             "open": false
           },
           "blocks": {}
@@ -367,8 +367,8 @@
         "faq_returns": {
           "type": "_faq-item",
           "settings": {
-            "question": "Can I return something I have used?",
-            "answer": "<p>You can return any item within 30 days. If it has been used, we will inspect it and refund the full amount when it can be restored to as-new condition.</p>",
+            "question": "Hoe onderhoud ik deze tas?",
+            "answer": "<p>Neem het leer af met een zachte, droge katoenen doek. Wil je het extra verzorgen, gebruik dan één à twee keer per jaar een natuurlijke leercrème. Test die eerst op een onopvallende plek en gebruik nooit zeep.</p>",
             "open": false
           },
           "blocks": {}
@@ -376,8 +376,8 @@
         "faq_guarantee": {
           "type": "_faq-item",
           "settings": {
-            "question": "What does the 5-year repair guarantee cover?",
-            "answer": "<p>Stitching, hardware, zips and edge finishing are repaired free of charge for five years. Wear from normal use, such as scratches and patina, is part of the leather's character and not covered.</p>",
+            "question": "Waarom ziet mijn tas er anders uit dan op de foto?",
+            "answer": "<p>Ons leer is een natuurproduct zonder kunstmatige toplaag. Nerven, kleine oneffenheden en kleurverschillen blijven zichtbaar, en door gebruik ontstaat een eigen patina. Daardoor is geen tas precies hetzelfde.</p>",
             "open": false
           },
           "blocks": {}
@@ -385,8 +385,8 @@
         "faq_leather": {
           "type": "_faq-item",
           "settings": {
-            "question": "Is the leather vegetable-tanned?",
-            "answer": "<p>Yes. All our leather is full-grain and vegetable-tanned at a single tannery forty kilometres from the workshop, without chromium.</p>",
+            "question": "Hoe lang heb ik garantie?",
+            "answer": "<p>Je hebt 2 jaar garantie op onderdelen en vakmanschap bij normaal gebruik. Normale slijtage zoals krasjes of het soepeler worden van het leer valt daar niet onder, omdat dat bij een leren product hoort.</p>",
             "open": false
           },
           "blocks": {}
@@ -399,11 +399,11 @@
         "faq_leather"
       ],
       "settings": {
-        "heading": "Questions about [title]",
-        "text": "<p>Still unsure? Our workshop answers within one working day.</p>",
-        "link_label": "Chat with us",
-        "link": "",
-        "link_opens_chat": true,
+        "heading": "Vragen over de [title]",
+        "text": "<p>Twijfel je nog? Onze klantenservice helpt je op werkdagen tussen 08.30 en 17.00 uur.</p>",
+        "link_label": "Neem contact op",
+        "link": "shopify://pages/contact",
+        "link_opens_chat": false,
         "layout": "horizontal",
         "align_with_grid": false,
         "background_color": "{{ settings.color_palette.background }}",
@@ -416,7 +416,7 @@
     "related_products": {
       "type": "related-products",
       "settings": {
-        "heading": "You may also like",
+        "heading": "Misschien ook iets voor jou",
         "intent": "related",
         "max_products": 4,
         "columns": 4,
