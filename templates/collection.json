@@ -16,8 +16,8 @@
         "text": "",
         "show_product_count": true,
         "show_breadcrumbs": true,
-        "parent_label": "Shop",
-        "parent_link": "shopify://collections/all",
+        "parent_label": "Tassen",
+        "parent_link": "shopify://collections/leren-tassen",
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 24,
         "padding-block-end": 16
@@ -35,7 +35,7 @@
           "leren-portemonnees"
         ],
         "image_ratio": "16 / 9",
-        "view_all_label": "",
+        "view_all_label": "Bekijk alles",
         "view_all_link": "shopify://collections/all",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
@@ -49,12 +49,13 @@
         "promo": {
           "type": "_collection-promo",
           "settings": {
-            "heading": "Made for everyday adventures",
-            "link_label": "Discover the collection",
-            "link": "",
+            "heading": "Tassen met karakter, net als jij",
+            "link_label": "Ontdek ons leer",
+            "link": "shopify://pages/ons-leer",
             "show_on_mobile": false,
             "text_color": "{{ settings.color_palette.background }}",
-            "overlay_color": "{{ settings.color_palette.foreground }}"
+            "overlay_color": "{{ settings.color_palette.foreground }}",
+            "image": "shopify://shop_images/ss-ugc-3.jpg"
           },
           "blocks": {}
         }
@@ -79,8 +80,8 @@
     "seo_text": {
       "type": "seo-text",
       "settings": {
-        "heading": "[title]: leather goods made for every day",
-        "text": "<p>Good everyday carry combines function, comfort and a look that lasts. In our [title] collection you will find carefully designed leather bags and accessories made for daily use, from classic laptop bags to compact shoulder bags and practical sleeves for work, travel and everything in between.</p><p>Our bags are made from full-grain, vegetable-tanned leather that ages beautifully and gains character the more you use it. Thoughtful compartments keep a laptop, notebook, documents and other essentials organised, without making the bag bulky or heavy.</p><p>Whether you are looking for a stylish leather work bag, a laptop bag or a compact everyday tote, every piece is cut, stitched and finished in our own workshop, and every part is kept in stock so it can be repaired for years to come.</p>",
+        "heading": "[title] van Spikes & Sparrow",
+        "text": "<p>Bij Spikes &amp; Sparrow vind je leren tassen en accessoires die gemaakt zijn om jaren mee te gaan. In onze collectie [title] kies je uit modellen die we in Nederland ontwerpen en die met de hand worden gemaakt van vol-nerf leer.</p><p>Ons leer is naakt afgewerkt met was en olie, zonder kunstmatige toplaag. Daardoor zie je de echte structuur van de huid, en krijgt elk exemplaar door gebruik een eigen patina. Krasjes, plooien en kleine kleurverschillen horen erbij en maken jouw tas uniek.</p><p>Bestel je vóór 15.00 uur, dan gaat je bestelling dezelfde werkdag de deur uit. Je hebt 2 jaar garantie op al onze producten, verzending is gratis vanaf €50 en retourneren binnen 14 dagen is kosteloos.</p>",
         "align_with_grid": true,
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
@@ -94,8 +95,8 @@
         "faq_delivery": {
           "type": "_faq-item",
           "settings": {
-            "question": "How long does delivery take?",
-            "answer": "<p>Orders placed before 15:00 on a working day leave the workshop the same day. Within the Netherlands and Belgium they usually arrive in 1–2 working days, elsewhere in the EU in 2–5.</p>",
+            "question": "Van welk leer zijn de tassen gemaakt?",
+            "answer": "<p>We gebruiken vol-nerf leer, onder meer Bronco (buffelleer met een robuuste uitstraling) en Apache (runderleer dat soepeler aanvoelt). Beide leersoorten ontwikkelen door gebruik een eigen patina.</p>",
             "open": false
           },
           "blocks": {}
@@ -103,8 +104,8 @@
         "faq_returns": {
           "type": "_faq-item",
           "settings": {
-            "question": "Can I return something I have used?",
-            "answer": "<p>You can return any item within 30 days. If it has been used, we will inspect it and refund the full amount when it can be restored to as-new condition.</p>",
+            "question": "Hoe snel wordt mijn bestelling geleverd?",
+            "answer": "<p>Bestel je op een werkdag vóór 15.00 uur, dan heb je je pakket in Nederland en België meestal de volgende werkdag in huis. Naar Duitsland duurt het 2 werkdagen.</p>",
             "open": false
           },
           "blocks": {}
@@ -112,8 +113,8 @@
         "faq_guarantee": {
           "type": "_faq-item",
           "settings": {
-            "question": "What does the 5-year repair guarantee cover?",
-            "answer": "<p>Stitching, hardware, zips and edge finishing are repaired free of charge for five years. Wear from normal use, such as scratches and patina, is part of the leather's character and not covered.</p>",
+            "question": "Kan ik mijn bestelling retourneren?",
+            "answer": "<p>Ja. Je hebt 14 dagen bedenktijd na ontvangst en retourneren is gratis. Het artikel moet ongebruikt zijn, in originele staat en met de labels eraan.</p>",
             "open": false
           },
           "blocks": {}
@@ -121,8 +122,8 @@
         "faq_leather": {
           "type": "_faq-item",
           "settings": {
-            "question": "Is the leather vegetable-tanned?",
-            "answer": "<p>Yes. All our leather is full-grain and vegetable-tanned at a single tannery forty kilometres from the workshop, without chromium.</p>",
+            "question": "Hoe lang heb ik garantie?",
+            "answer": "<p>Je hebt 2 jaar garantie op onderdelen en vakmanschap bij normaal gebruik. Ook na die periode kijken we graag of we je tas kunnen repareren.</p>",
             "open": false
           },
           "blocks": {}
@@ -135,7 +136,7 @@
         "faq_leather"
       ],
       "settings": {
-        "heading": "About [title]",
+        "heading": "Veelgestelde vragen over [title]",
         "text": "",
         "link_label": "",
         "link": "",

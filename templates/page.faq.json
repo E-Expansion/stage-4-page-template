@@ -26,115 +26,275 @@
     "faq": {
       "type": "faq",
       "blocks": {
-        "faq_1": {
+        "faq_nl_1": {
           "type": "_faq-item",
           "settings": {
-            "question": "How long does delivery take?",
-            "answer": "<p>Orders placed before 15:00 on a working day leave the workshop the same day. Within the Netherlands and Belgium they usually arrive in 1–2 working days, elsewhere in the EU in 2–5.</p>",
+            "question": "Wat voor merk is Spikes & Sparrow?",
+            "answer": "<p>Spikes &amp; Sparrow is een Nederlands merk dat sinds 1998 leren tassen en accessoires maakt met een eigen identiteit. Onze ontwerpen combineren een robuuste stijl met gebruiksgemak, en zijn gemaakt om jarenlang met je mee te gaan. Door gebruik wordt het leer soepeler en krijgt het een unieke uitstraling.</p>",
             "open": true
           },
           "blocks": {}
         },
-        "faq_2": {
+        "faq_nl_2": {
           "type": "_faq-item",
           "settings": {
-            "question": "Do you ship outside the EU?",
-            "answer": "<p>We ship to the UK, Switzerland, Norway and the United States. Import duties and taxes for orders outside the EU are calculated at checkout.</p>",
+            "question": "Waar worden de tassen gemaakt?",
+            "answer": "<p>Onze collectie wordt in Nederland ontworpen en met de hand gemaakt door ervaren vakmensen in India. We werken met productiepartners die we kennen en vertrouwen, en die werken volgens internationale normen zoals BSCI of SA8000.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_3": {
+        "faq_nl_3": {
           "type": "_faq-item",
           "settings": {
-            "question": "Can I track my order?",
-            "answer": "<p>Yes. As soon as your order leaves the workshop you receive an email with a tracking link.</p>",
+            "question": "Zijn er ook winkels waar ik de tassen kan zien?",
+            "answer": "<p>Er zijn geen Spikes &amp; Sparrow winkels, maar onze tassen zijn verkrijgbaar bij verkooppunten in heel Europa en daarbuiten. Zo kun je de collectie en ons leer van dichtbij bekijken.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_4": {
+        "faq_nl_4": {
           "type": "_faq-item",
           "settings": {
-            "question": "Can I add gift wrap and a note?",
-            "answer": "<p>Yes. Tick the gift wrap option on the product page and write your note. We wrap it in recycled paper with a brass seal and leave the price off the packing slip.</p>",
+            "question": "Hoe word ik verkooppunt van Spikes & Sparrow?",
+            "answer": "<p>Neem contact op met onze klantenservice en vertel kort iets over je winkel of webshop. We nemen daarna contact met je op om de mogelijkheden te bespreken.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_5": {
+        "faq_nl_5": {
           "type": "_faq-item",
           "settings": {
-            "question": "Can I return something I have used?",
-            "answer": "<p>You can return any item within 30 days. If it has been used, we will inspect it and refund the full amount when it can be restored to as-new condition.</p>",
+            "question": "Van welk leer zijn de tassen gemaakt?",
+            "answer": "<p>Alle producten zijn van echt leer, van huiden die vrijkomen als bijproduct van de vlees- en zuivelindustrie. We gebruiken onder meer Bronco, van vol-nerf buffelleer, en Apache, van vol-nerf runderleer. Vol-nerf is de bovenste en sterkste laag van de huid en kan met goede zorg tientallen jaren mee.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_6": {
+        "faq_nl_6": {
           "type": "_faq-item",
           "settings": {
-            "question": "How do I start a return?",
-            "answer": "<p>Send us a message with your order number. We reply within one working day with a return label. Refunds are made to your original payment method within 5 working days of receiving the item.</p>",
+            "question": "Wat is het verschil tussen Bronco en Apache leer?",
+            "answer": "<p>Bronco is vol-nerf buffelleer met een stoere, robuuste uitstraling en een zichtbare natuurlijke structuur. Apache is vol-nerf runderleer dat soepeler aanvoelt en iets gladder oogt. Beide ontwikkelen door gebruik een eigen patina, dus de keuze hangt vooral af van je smaak.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_7": {
+        "faq_nl_7": {
           "type": "_faq-item",
           "settings": {
-            "question": "What does the 5-year repair guarantee cover?",
-            "answer": "<p>Stitching, hardware, zips and edge finishing are repaired free of charge for five years. Wear from normal use, such as scratches and patina, is part of the leather's character and not covered.</p>",
+            "question": "Waarom ziet geen enkele tas er precies hetzelfde uit?",
+            "answer": "<p>We gebruiken naakt vol-nerf leer, zonder kunstmatige toplaag. Nerven, kleine oneffenheden en kleurverschillen blijven daardoor zichtbaar. Door gebruik ontstaat daarnaast een patina, zodat elke tas net zo uniek wordt als de eigenaar.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_8": {
+        "faq_nl_8": {
           "type": "_faq-item",
           "settings": {
-            "question": "What if my item is older than five years?",
-            "answer": "<p>We still repair it, at cost. We keep the parts in stock for every piece we have ever sold, so nothing has to be replaced because a part is missing.</p>",
+            "question": "Zijn krasjes en kleurverschillen normaal?",
+            "answer": "<p>Ja. Kleine krasjes, nerven, plooien en kleurverschillen horen bij het karakter van ons leer. Leer is een natuurproduct en verandert tijdens het gebruik, en juist dat geeft onze tassen hun authentieke uitstraling.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_9": {
+        "faq_nl_9": {
           "type": "_faq-item",
           "settings": {
-            "question": "How do I care for my leather?",
-            "answer": "<p>Wipe it with a dry cloth and condition it two to four times a year. Let wet leather dry slowly at room temperature, never on a heater. Our care guide explains it step by step.</p>",
+            "question": "Wat is RFID-bescherming?",
+            "answer": "<p>RFID-bescherming helpt voorkomen dat de gegevens van je contactloze betaalpassen ongewenst worden uitgelezen. Vrijwel al onze portemonnees en pashouders hebben het, je herkent het aan het RFID-symbool aan de binnenkant.</p>",
             "open": false
           },
           "blocks": {}
         },
-        "faq_10": {
+        "faq_nl_10": {
           "type": "_faq-item",
           "settings": {
-            "question": "Is the leather vegetable-tanned?",
-            "answer": "<p>Yes. All our leather is full-grain and vegetable-tanned at a single tannery forty kilometres from the workshop, without chromium.</p>",
+            "question": "Hoe onderhoud ik mijn leren tas?",
+            "answer": "<p>Neem het leer af met een zachte, droge katoenen doek en gebruik geen zeep. Wil je het extra verzorgen, gebruik dan één à twee keer per jaar een natuurlijke leercrème of een spray voor nubuck en suède. Test die altijd eerst op een onopvallende plek. Meer tips lees je op <a href=\"/pages/onderhoud\">Onderhoud van je leren tas</a>.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_11": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Kan een Spikes & Sparrow tas tegen regen?",
+            "answer": "<p>Ons leer heeft geen afsluitende toplaag en is daarom niet beschermd tegen regen. Langdurig of veel water kan vlekken of kleurverschillen geven. Bij onze rugzakken leveren we een regenhoes mee.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_12": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Kan het leer afgeven op mijn kleding?",
+            "answer": "<p>Een nieuwe tas kan in het begin wat kleur afgeven, vergelijkbaar met een nieuwe spijkerbroek, vooral bij warmte, vocht of transpiratie. Dat neemt af naarmate de was en olie verder in het leer trekken.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_13": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Hoe kan ik betalen?",
+            "answer": "<p>Je kunt betalen met iDEAL/Wero, iDEAL in3, Klarna, Google Pay, Maestro, Mastercard, Bancontact, PayPal, Visa en VPAY.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_14": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Kan ik achteraf betalen?",
+            "answer": "<p>Ja, met Klarna. Je ontvangt je bestelling eerst thuis en betaalt binnen 30 dagen. Kies Klarna bij het afrekenen.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_15": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Kan ik mijn bestelling nog wijzigen of annuleren?",
+            "answer": "<p>Neem zo snel mogelijk contact op met onze klantenservice via +31 (0)488 420 860 (maandag tot en met vrijdag, 08.30 tot 17.00 uur). Zolang je pakket nog niet aan de vervoerder is overgedragen, kijken we wat er mogelijk is.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_16": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Waarom heeft Spikes & Sparrow niet vaak aanbiedingen?",
+            "answer": "<p>We kiezen voor een eerlijke prijs, het hele jaar door. Onze tassen zijn gemaakt om jarenlang mee te gaan. Af en toe hebben we wel een actie, dus houd onze website en social media in de gaten.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_17": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Heb ik een account nodig om te bestellen?",
+            "answer": "<p>Nee, je kunt gewoon als gast afrekenen. Met een gratis Shop-account kun je wel al je bestellingen op één plek bekijken en volgen.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_18": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Naar welke landen verzenden jullie?",
+            "answer": "<p>Naar Nederland, België, Duitsland, Frankrijk, Ierland en Griekenland. Staat je land er niet tussen, neem dan contact met ons op.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_19": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Wat kost verzenden?",
+            "answer": "<p>In Nederland is verzenden gratis vanaf €50, daaronder betaal je €2,95. Naar België, Duitsland en Ierland is het gratis vanaf €50 en anders €4,95. Naar Frankrijk en Griekenland is het gratis vanaf €100 en anders €6,95.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_20": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Hoe snel wordt mijn bestelling geleverd?",
+            "answer": "<p>Bestel je op een werkdag vóór 15.00 uur, dan ontvang je je pakket in Nederland en België meestal de volgende werkdag. Naar Duitsland duurt het 2 werkdagen, naar Frankrijk en Ierland 4 tot 5 en naar Griekenland 6 tot 7 werkdagen.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_21": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Hoe lang heb ik om te retourneren?",
+            "answer": "<p>Je hebt 14 dagen bedenktijd na ontvangst. Stuur het artikel ongebruikt, in originele staat en met de labels eraan terug.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_22": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Wat kost retourneren?",
+            "answer": "<p>Retourneren is gratis. Je retourlabel maak je aan via www.spikesandsparrow.com/returnlabel. Bij speciale acties kunnen er retourkosten gelden.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_23": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Wanneer krijg ik mijn geld terug?",
+            "answer": "<p>Binnen 14 dagen nadat we je retour hebben ontvangen, via de betaalmethode waarmee je hebt betaald. Wat je met een cadeaubon hebt betaald, krijg je terug als cadeaubontegoed.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_24": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Hoe lang heb ik garantie?",
+            "answer": "<p>Je hebt 2 jaar garantie op al onze producten, vanaf de aankoopdatum op je aankoopbewijs. In principe repareren we de tas, alleen in uitzonderlijke gevallen vervangen we hem of betalen we terug.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_25": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Wat valt niet onder de garantie?",
+            "answer": "<p>Normale slijtage zoals krassen, kleine beschadigingen, slijtage van ritsen en het gladder worden of uitrekken van het leer. Dat hoort bij een leren product.</p>",
+            "open": false
+          },
+          "blocks": {}
+        },
+        "faq_nl_26": {
+          "type": "_faq-item",
+          "settings": {
+            "question": "Kan mijn tas na de garantieperiode nog gerepareerd worden?",
+            "answer": "<p>In de meeste gevallen wel, tegen betaling. Mail naar service@spikesandsparrow.com met een uitleg en duidelijke foto's, dan zoeken we uit wat er mogelijk is. Soms sturen we een reserveonderdeel op dat een schoenmaker kan plaatsen.</p>",
             "open": false
           },
           "blocks": {}
         }
       },
       "block_order": [
-        "faq_1",
-        "faq_2",
-        "faq_3",
-        "faq_4",
-        "faq_5",
-        "faq_6",
-        "faq_7",
-        "faq_8",
-        "faq_9",
-        "faq_10"
+        "faq_nl_1",
+        "faq_nl_2",
+        "faq_nl_3",
+        "faq_nl_4",
+        "faq_nl_5",
+        "faq_nl_6",
+        "faq_nl_7",
+        "faq_nl_8",
+        "faq_nl_9",
+        "faq_nl_10",
+        "faq_nl_11",
+        "faq_nl_12",
+        "faq_nl_13",
+        "faq_nl_14",
+        "faq_nl_15",
+        "faq_nl_16",
+        "faq_nl_17",
+        "faq_nl_18",
+        "faq_nl_19",
+        "faq_nl_20",
+        "faq_nl_21",
+        "faq_nl_22",
+        "faq_nl_23",
+        "faq_nl_24",
+        "faq_nl_25",
+        "faq_nl_26"
       ],
       "settings": {
-        "heading": "Frequently asked questions",
-        "text": "<p>Still unsure? Our workshop answers within one working day.</p>",
-        "link_label": "Chat with us",
-        "link": "",
-        "link_opens_chat": true,
+        "heading": "Veelgestelde vragen",
+        "text": "<p>Hier vind je antwoorden op de meest gestelde vragen over onze tassen, ons leer, onderhoud, bestellen, retourneren en garantie. Staat je vraag er niet tussen? Onze klantenservice helpt je op werkdagen tussen 08.30 en 17.00 uur.</p>",
+        "link_label": "Neem contact op",
+        "link": "shopify://pages/contact",
+        "link_opens_chat": false,
         "layout": "horizontal",
         "align_with_grid": false,
         "background_color": "{{ settings.color_palette.background }}",

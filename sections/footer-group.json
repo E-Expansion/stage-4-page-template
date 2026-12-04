@@ -28,10 +28,10 @@
         "menu_help": {
           "type": "_footer-menu",
           "settings": {
-            "heading": "Help",
+            "heading": "Klantenservice",
             "menu": "help",
-            "button_label": "Direct chat",
-            "button_link": "",
+            "button_label": "Neem contact op",
+            "button_link": "shopify://pages/contact",
             "button_opens_chat": true
           },
           "blocks": {}
@@ -39,7 +39,7 @@
         "menu_about": {
           "type": "_footer-menu",
           "settings": {
-            "heading": "About",
+            "heading": "Over ons",
             "menu": "about",
             "button_label": "",
             "button_link": "",
@@ -55,10 +55,10 @@
       ],
       "name": "t:names.footer",
       "settings": {
-        "description": "<p>Cut, stitched and repaired in one workshop since 1994. Parts kept in stock for every piece we have ever sold.</p>",
+        "description": "<p>Leren tassen met karakter. Nederlands design sinds 1998, gemaakt van naakt vol-nerf leer dat mooier wordt door gebruik.</p>",
         "show_payment_icons": true,
-        "payment_types": "paypal, ideal, maestro, visa, master, apple_pay, american_express, klarna",
-        "copyright_text": "generic Shopify template",
+        "payment_types": "ideal, bancontact, klarna, paypal, google_pay, maestro, master, visa",
+        "copyright_text": "Spikes & Sparrow",
         "legal_menu": "legal",
         "show_credit": true,
         "section_width": "page-width",

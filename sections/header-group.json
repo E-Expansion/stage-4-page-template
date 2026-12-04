@@ -17,7 +17,7 @@
         "item_returns": {
           "type": "_top-bar-item",
           "settings": {
-            "text": "30-day free returns",
+            "text": "2 jaar garantie",
             "link": ""
           },
           "blocks": {}
@@ -25,7 +25,7 @@
         "item_support": {
           "type": "_top-bar-item",
           "settings": {
-            "text": "Support: Mon-Fri 9-17",
+            "text": "4,9 bij Trusted Shops",
             "link": ""
           },
           "blocks": {}
@@ -36,10 +36,10 @@
         "item_support"
       ],
       "settings": {
-        "free_shipping_threshold": 75,
-        "free_shipping_text": "Free shipping on orders over [threshold]",
-        "free_shipping_remaining_text": "you are [amount] away",
-        "free_shipping_success_text": "You've unlocked free shipping",
+        "free_shipping_threshold": 50,
+        "free_shipping_text": "Gratis verzending vanaf [threshold]",
+        "free_shipping_remaining_text": "nog [amount] tot gratis verzending",
+        "free_shipping_success_text": "Je bestelling wordt gratis verzonden",
         "show_indicator": true,
         "indicator_color": "",
         "font": "var(--font-accent--family)",
@@ -58,8 +58,8 @@
         "nav_shop_all": {
           "type": "_header-nav-item",
           "settings": {
-            "label": "Shop all",
-            "link": "shopify://collections/all"
+            "label": "Alle tassen",
+            "link": "shopify://collections/leren-tassen"
           },
           "blocks": {}
         },
@@ -456,11 +456,11 @@
         "logo_text_size_mobile": "1.375rem",
         "nav_font": "var(--font-body--family)",
         "nav_font_size": "0.875rem",
-        "featured_collection": "everyday-carry",
-        "featured_image": "shopify://shop_images/Dropdown_Collection_Image.png",
-        "featured_text": "The autumn edit, twelve pieces, made in small runs.",
+        "featured_collection": "leren-tassen",
+        "featured_image": "shopify://shop_images/ss-megamenu.jpg",
+        "featured_text": "Ontdek onze leren tassen, gemaakt om mooier te worden met elke dag dat je ze draagt.",
         "show_search": true,
-        "search_placeholder": "Search Products",
+        "search_placeholder": "Waar ben je naar op zoek?",
         "show_country": true,
         "show_language": false,
         "show_account": true,

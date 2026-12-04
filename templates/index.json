@@ -12,13 +12,13 @@
     "hero_banner": {
       "type": "hero-banner",
       "settings": {
-        "image": "shopify://shop_images/Leatherworker_Sewing_a_Cognac_Tote.png",
-        "heading": "Objects built to be repaired, not replaced.",
-        "text": "<p>Every piece is cut, stitched and finished in our own workshop from full-grain leather and solid brass. We keep the parts to mend it for as long as you own it.</p>",
-        "button_label": "Shop the collection",
-        "button_link": "shopify://collections/all",
-        "subtext": "Free shipping over €75 · 30-day returns",
-        "subtext_mobile": "Support Mon-Fri 09:00-17:00 · 30-day returns",
+        "image": "shopify://shop_images/ss-hero-homepage.jpg",
+        "heading": "Leren tassen met karakter",
+        "text": "<p>Ontworpen in Nederland sinds 1998, gemaakt van naakt vol-nerf leer. Je tas krijgt een eigen patina en wordt mooier met elke dag dat je hem draagt.</p>",
+        "button_label": "Ontdek de collectie",
+        "button_link": "shopify://collections/leren-tassen",
+        "subtext": "Gratis verzending vanaf €50 · 2 jaar garantie",
+        "subtext_mobile": "Gratis verzending vanaf €50 · Gratis retour",
         "text_color": "{{ settings.color_palette.background }}",
         "heading_size": "2.5rem",
         "heading_size_mobile": "1.75rem",
@@ -38,8 +38,8 @@
           "type": "_usp-item",
           "settings": {
             "icon": "truck",
-            "title": "Free shipping over €75",
-            "text": "Dispatched within 24 hours"
+            "title": "Gratis verzending vanaf €50",
+            "text": "Voor 15.00 uur besteld, de volgende werkdag in huis (NL/BE)"
           },
           "blocks": {}
         },
@@ -47,8 +47,8 @@
           "type": "_usp-item",
           "settings": {
             "icon": "return",
-            "title": "30-day free returns",
-            "text": "Prepaid label in every order"
+            "title": "Gratis retourneren",
+            "text": "14 dagen bedenktijd, retourlabel via onze site"
           },
           "blocks": {}
         },
@@ -56,8 +56,8 @@
           "type": "_usp-item",
           "settings": {
             "icon": "tools",
-            "title": "5-year repair guarantee",
-            "text": "Parts kept in stock, always"
+            "title": "2 jaar garantie",
+            "text": "Ook daarna repareren we graag voor je"
           },
           "blocks": {}
         },
@@ -65,8 +65,8 @@
           "type": "_usp-item",
           "settings": {
             "icon": "shield",
-            "title": "Secure payment",
-            "text": "iDEAL · Visa · PayPal · Klarna"
+            "title": "Veilig betalen",
+            "text": "iDEAL · Bancontact · PayPal · Klarna"
           },
           "blocks": {}
         }
@@ -92,7 +92,7 @@
           "type": "_category-card",
           "settings": {
             "collection": "leren-tassen",
-            "image": "",
+            "image": "shopify://shop_images/ss-cat-tassen.jpg",
             "title": "Tassen"
           },
           "blocks": {}
@@ -101,7 +101,7 @@
           "type": "_category-card",
           "settings": {
             "collection": "hippe-kleine-tasjes",
-            "image": "",
+            "image": "shopify://shop_images/ss-cat-kleine-tassen.jpg",
             "title": "Kleine tassen"
           },
           "blocks": {}
@@ -110,7 +110,7 @@
           "type": "_category-card",
           "settings": {
             "collection": "leren-laptoptassen",
-            "image": "",
+            "image": "shopify://shop_images/ss-cat-laptoptassen.jpg",
             "title": "Laptoptassen"
           },
           "blocks": {}
@@ -119,7 +119,7 @@
           "type": "_category-card",
           "settings": {
             "collection": "leren-reistassen",
-            "image": "",
+            "image": "shopify://shop_images/ss-cat-reistassen.jpg",
             "title": "Reistassen"
           },
           "blocks": {}
@@ -128,7 +128,7 @@
           "type": "_category-card",
           "settings": {
             "collection": "leren-rugzakken",
-            "image": "",
+            "image": "shopify://shop_images/ss-cat-rugzakken.jpg",
             "title": "Rugzakken"
           },
           "blocks": {}
@@ -137,7 +137,7 @@
           "type": "_category-card",
           "settings": {
             "collection": "leren-portemonnees",
-            "image": "",
+            "image": "shopify://shop_images/ss-cat-portemonnees.jpg",
             "title": "Portemonnees"
           },
           "blocks": {}
@@ -152,11 +152,11 @@
         "card_portemonnees"
       ],
       "settings": {
-        "heading": "Start with a category",
-        "text": "<p>Six categories, from everyday shoppers to card holders.</p>",
-        "link_label": "View all products",
-        "link_label_mobile": "View all",
-        "link": "shopify://collections/all",
+        "heading": "Kies je categorie",
+        "text": "<p>Van een compacte crossbody tot een ruime weekendtas, er is een leren tas voor elk moment.</p>",
+        "link_label": "Bekijk alle tassen",
+        "link_label_mobile": "Alle tassen",
+        "link": "shopify://collections/leren-tassen",
         "image_ratio": "4 / 3",
         "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background }}",
@@ -172,78 +172,78 @@
         "mention_vogue": {
           "type": "_press-mention",
           "settings": {
-            "publication": "Vogue",
-            "logo": "shopify://shop_images/vogue_logo.png",
+            "publication": "Nederlands design sinds 1998",
+            "logo": "",
             "logo_height": 32,
-            "quote": "Craftsmanship with a quiet, enduring confidence.",
-            "author": "Author name",
-            "author_image": "shopify://shop_images/amos-bar-zeev-IjA4vTJ3PHY-unsplash.jpg",
-            "link": ""
+            "quote": "Elke tas wordt in Nederland ontworpen, met oog voor hoe je hem elke dag gebruikt.",
+            "author": "",
+            "author_image": "",
+            "link": "shopify://pages/ons-verhaal"
           },
           "blocks": {}
         },
         "mention_esquire": {
           "type": "_press-mention",
           "settings": {
-            "publication": "Esquire",
-            "logo": "shopify://shop_images/Esquire_logo.png",
+            "publication": "Naakt vol-nerf leer",
+            "logo": "",
             "logo_height": 32,
-            "quote": "The kind of leather goods that only get better with age.",
-            "author": "Author name",
-            "author_image": "shopify://shop_images/amos-bar-zeev-IjA4vTJ3PHY-unsplash.jpg",
-            "link": ""
+            "quote": "Geen kunstmatige toplaag, dus je ziet de echte structuur van de huid. Elke tas is daardoor uniek.",
+            "author": "",
+            "author_image": "",
+            "link": "shopify://pages/ons-leer"
           },
           "blocks": {}
         },
         "mention_mens_health": {
           "type": "_press-mention",
           "settings": {
-            "publication": "Men's Health",
-            "logo": "shopify://shop_images/Mens-Health-logo.png",
+            "publication": "Mooier door gebruik",
+            "logo": "",
             "logo_height": 32,
-            "quote": "Built for the everyday, without looking ordinary.",
-            "author": "Author name",
-            "author_image": "shopify://shop_images/amos-bar-zeev-IjA4vTJ3PHY-unsplash.jpg",
-            "link": ""
+            "quote": "Door aanraking, zonlicht en dagelijks gebruik krijgt het leer een warme patina die alleen jouw tas heeft.",
+            "author": "",
+            "author_image": "",
+            "link": "shopify://pages/ons-leer"
           },
           "blocks": {}
         },
         "mention_cosmopolitan": {
           "type": "_press-mention",
           "settings": {
-            "publication": "Cosmopolitan",
-            "logo": "shopify://shop_images/Cosmopolitan-Logo.png",
+            "publication": "Eerlijke productie",
+            "logo": "",
             "logo_height": 32,
-            "quote": "Thoughtful essentials worth carrying everywhere.",
-            "author": "Author name",
-            "author_image": "shopify://shop_images/amos-bar-zeev-IjA4vTJ3PHY-unsplash.jpg",
-            "link": ""
+            "quote": "Onze tassen worden met de hand gemaakt in fabrieken die werken volgens BSCI of SA8000.",
+            "author": "",
+            "author_image": "",
+            "link": "shopify://pages/eerlijke-productie"
           },
           "blocks": {}
         },
         "mention_marie_claire": {
           "type": "_press-mention",
           "settings": {
-            "publication": "Marie Claire",
-            "logo": "shopify://shop_images/Marie-Claire-logo.png",
+            "publication": "Lid van de Leather Working Group",
+            "logo": "",
             "logo_height": 32,
-            "quote": "Modern heirlooms, made with rare attention to detail.",
-            "author": "Author name",
-            "author_image": "shopify://shop_images/amos-bar-zeev-IjA4vTJ3PHY-unsplash.jpg",
-            "link": ""
+            "quote": "We steunen een verantwoordere leerproductie en gebruiken alleen huiden die een bijproduct zijn van de vlees- en zuivelindustrie.",
+            "author": "",
+            "author_image": "",
+            "link": "shopify://pages/eerlijke-productie"
           },
           "blocks": {}
         },
         "mention_monocle": {
           "type": "_press-mention",
           "settings": {
-            "publication": "Monocle",
-            "logo": "shopify://shop_images/monocle-logo.webp",
+            "publication": "Gemaakt om te repareren",
+            "logo": "",
             "logo_height": 32,
-            "quote": "An honest approach to materials, form and longevity.",
-            "author": "Author name",
-            "author_image": "shopify://shop_images/amos-bar-zeev-IjA4vTJ3PHY-unsplash.jpg",
-            "link": ""
+            "quote": "Twee jaar garantie, en ook daarna kijken we graag of we je tas kunnen repareren.",
+            "author": "",
+            "author_image": "",
+            "link": "shopify://pages/garantie-en-reparatie"
           },
           "blocks": {}
         }
@@ -257,10 +257,10 @@
         "mention_monocle"
       ],
       "settings": {
-        "heading": "As featured in",
+        "heading": "Waar we voor staan",
         "columns": 3,
         "mobile_visible": 3,
-        "button_label": "Read more",
+        "button_label": "Lees meer",
         "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
@@ -272,17 +272,13 @@
     "curated_products": {
       "type": "curated-products",
       "settings": {
-        "heading": "Curated products",
-        "subheading": "Hand picked by our team at Atelier",
+        "heading": "Onze bestsellers",
+        "subheading": "De tassen die het vaakst met onze klanten mee op pad gaan",
         "products": [
-          "engraved-watch-strap",
-          "atlas-leather-weekender-bag",
-          "compass-leather-keychain",
-          "heritage-leather-wallet",
-          "glasses-case-cream",
-          "journal-cover-cream",
-          "desk-mat-cream",
-          "classic-belt-cream"
+          "leren-heuptas-missouri-donkerbruin",
+          "leren-schoudertas-eliana-brandy-cognac",
+          "leren-crossbodytas-valarie-brandy-cognac",
+          "leren-rfid-portemonnee-telefoonhouder-mace-brandy-cognac"
         ],
         "max_products": 4,
         "columns": 4,
@@ -299,36 +295,36 @@
         "post_milesandmakers": {
           "type": "_ugc-post",
           "settings": {
-            "image": "shopify://shop_images/miles_and_makers.png",
-            "handle": "milesandmakers",
-            "link": ""
+            "image": "shopify://shop_images/ss-ugc-1.jpg",
+            "handle": "spikesandsparrow",
+            "link": "https://www.instagram.com/spikesandsparrow/"
           },
           "blocks": {}
         },
         "post_studio_sunday": {
           "type": "_ugc-post",
           "settings": {
-            "image": "shopify://shop_images/studio_sunday.png",
-            "handle": "studio.sunday",
-            "link": ""
+            "image": "shopify://shop_images/ss-ugc-2.jpg",
+            "handle": "spikesandsparrow",
+            "link": "https://www.instagram.com/spikesandsparrow/"
           },
           "blocks": {}
         },
         "post_roamingwithjules": {
           "type": "_ugc-post",
           "settings": {
-            "image": "shopify://shop_images/roaming_with_jules.png",
-            "handle": "roamingwithjules",
-            "link": ""
+            "image": "shopify://shop_images/ss-ugc-3.jpg",
+            "handle": "spikesandsparrow",
+            "link": "https://www.instagram.com/spikesandsparrow/"
           },
           "blocks": {}
         },
         "post_wornandloved": {
           "type": "_ugc-post",
           "settings": {
-            "image": "shopify://shop_images/worn_and_loved.png",
-            "handle": "wornandloved",
-            "link": ""
+            "image": "shopify://shop_images/ss-ugc-4.jpg",
+            "handle": "spikesandsparrow",
+            "link": "https://www.instagram.com/spikesandsparrow/"
           },
           "blocks": {}
         }
@@ -340,11 +336,11 @@
         "post_wornandloved"
       ],
       "settings": {
-        "heading": "Made for your everyday",
-        "brand_handle": "atelier.goods",
-        "brand_link": "",
-        "follow_label": "Follow",
-        "caption": "Shared by our community. Tag [handle] for a chance to be featured.",
+        "heading": "Tassen met karakter, net als jij",
+        "brand_handle": "spikesandsparrow",
+        "brand_link": "https://www.instagram.com/spikesandsparrow/",
+        "follow_label": "Volg ons",
+        "caption": "Zo dragen onze klanten hun Spikes & Sparrow. Tag [handle] en wie weet staat jouw tas hier binnenkort.",
         "columns": 4,
         "section_width": "page-width",
         "background_color": "{{ settings.color_palette.background }}",
@@ -361,24 +357,24 @@
         "stat_founded": {
           "type": "_brand-story-stat",
           "settings": {
-            "value": "1994",
-            "label": "Workshop founded"
+            "value": "1998",
+            "label": "Nederlands design sinds"
           },
           "blocks": {}
         },
         "stat_tannery": {
           "type": "_brand-story-stat",
           "settings": {
-            "value": "1 tannery",
-            "label": "Single, traceable source"
+            "value": "4,9",
+            "label": "Beoordeling bij Trusted Shops"
           },
           "blocks": {}
         },
         "stat_guarantee": {
           "type": "_brand-story-stat",
           "settings": {
-            "value": "5 years",
-            "label": "Repair guarantee"
+            "value": "2 jaar",
+            "label": "Garantie op al onze producten"
           },
           "blocks": {}
         }
@@ -389,12 +385,12 @@
         "stat_guarantee"
       ],
       "settings": {
-        "image": "shopify://shop_images/our_story_image.png",
+        "image": "shopify://shop_images/ss-brand-story.jpg",
         "image_position": "left",
-        "heading": "Two benches, eleven pairs of hands, one town",
-        "text": "<p>We buy full-grain hides from a single tannery forty kilometres from the workshop, cut them by hand, and stitch every seam on machines older than the company. Nothing leaves the bench until it has been checked twice.</p>",
-        "link_label": "Read how we make things",
-        "link": "shopify://collections/all",
+        "heading": "Wat er ook met je tas gebeurt, hij wordt alleen maar mooier",
+        "text": "<p>Wij vinden dat een tas moet laten zien waar hij van gemaakt is. Daarom werken we met naakt leer, zonder kunstmatige beschermlaag. Het gaat glanzen op plekken die tegen je aan schuren, het kreukt op zijn eigen manier en je dagelijkse leven laat er sporen in achter. Zo wordt je tas na verloop van tijd persoonlijker, en net zo uniek als jij.</p>",
+        "link_label": "Lees meer over ons leer",
+        "link": "shopify://pages/ons-leer",
         "mobile_image_ratio": "4 / 3",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
@@ -409,8 +405,8 @@
         "faq_delivery": {
           "type": "_faq-item",
           "settings": {
-            "question": "How long does delivery take?",
-            "answer": "<p>Orders placed before 15:00 on a working day leave the workshop the same day. Within the Netherlands and Belgium they usually arrive in 1–2 working days, elsewhere in the EU in 2–5.</p>",
+            "question": "Hoe snel wordt mijn bestelling geleverd?",
+            "answer": "<p>Bestel je op een werkdag vóór 15.00 uur, dan heb je je pakket in Nederland en België meestal de volgende werkdag in huis. Naar Duitsland duurt het 2 werkdagen, naar Frankrijk en Ierland 4 tot 5 werkdagen en naar Griekenland 6 tot 7 werkdagen. Je ontvangt altijd een track &amp; trace-code.</p>",
             "open": false
           },
           "blocks": {}
@@ -418,8 +414,8 @@
         "faq_returns": {
           "type": "_faq-item",
           "settings": {
-            "question": "Can I return something I have used?",
-            "answer": "<p>You can return any item within 30 days. If it has been used, we will inspect it and refund the full amount when it can be restored to as-new condition.</p>",
+            "question": "Wat kost verzenden?",
+            "answer": "<p>In Nederland verzenden we gratis vanaf €50, daaronder betaal je €2,95. Naar België, Duitsland en Ierland is verzending gratis vanaf €50 en anders €4,95. Naar Frankrijk en Griekenland verzenden we gratis vanaf €100 en anders voor €6,95.</p>",
             "open": false
           },
           "blocks": {}
@@ -427,8 +423,8 @@
         "faq_guarantee": {
           "type": "_faq-item",
           "settings": {
-            "question": "What does the 5-year repair guarantee cover?",
-            "answer": "<p>Stitching, hardware, zips and edge finishing are repaired free of charge for five years. Wear from normal use, such as scratches and patina, is part of the leather's character and not covered.</p>",
+            "question": "Kan ik mijn bestelling retourneren?",
+            "answer": "<p>Ja. Je hebt 14 dagen bedenktijd na ontvangst en retourneren is gratis. Stuur het artikel ongebruikt, in originele staat en met de labels eraan terug met het retourformulier uit je pakket.</p>",
             "open": false
           },
           "blocks": {}
@@ -436,8 +432,8 @@
         "faq_leather": {
           "type": "_faq-item",
           "settings": {
-            "question": "Is the leather vegetable-tanned?",
-            "answer": "<p>Yes. All our leather is full-grain and vegetable-tanned at a single tannery forty kilometres from the workshop, without chromium.</p>",
+            "question": "Hoe lang heb ik garantie?",
+            "answer": "<p>Je hebt 2 jaar garantie op al onze producten, op onderdelen en vakmanschap bij normaal gebruik. Waar mogelijk repareren we je tas. Ook na de garantieperiode kun je bij ons terecht voor reparatie.</p>",
             "open": false
           },
           "blocks": {}
@@ -445,8 +441,8 @@
         "faq_shipping": {
           "type": "_faq-item",
           "settings": {
-            "question": "Do you ship outside the EU?",
-            "answer": "<p>We ship to the UK, Switzerland, Norway and the United States. Import duties and taxes for orders outside the EU are calculated at checkout.</p>",
+            "question": "Is een Spikes & Sparrow tas gemaakt van echt leer?",
+            "answer": "<p>Ja. We gebruiken vol-nerf leer van koeien en buffels, van huiden die vrijkomen als bijproduct van de vlees- en zuivelindustrie. Het leer is naakt afgewerkt met was en olie, daardoor krijgt het met de tijd een mooie patina.</p>",
             "open": false
           },
           "blocks": {}
@@ -460,11 +456,11 @@
         "faq_shipping"
       ],
       "settings": {
-        "heading": "Questions we get a lot",
-        "text": "<p>Still unsure? Our workshop answers within one working day.</p>",
-        "link_label": "Chat with us",
-        "link": "",
-        "link_opens_chat": true,
+        "heading": "Veelgestelde vragen",
+        "text": "<p>Staat je vraag er niet tussen? Onze klantenservice helpt je op werkdagen tussen 08.30 en 17.00 uur.</p>",
+        "link_label": "Neem contact op",
+        "link": "shopify://pages/contact",
+        "link_opens_chat": false,
         "layout": "horizontal",
         "align_with_grid": false,
         "background_color": "{{ settings.color_palette.background }}",
@@ -477,14 +473,14 @@
     "newsletter_signup": {
       "type": "newsletter-signup",
       "settings": {
-        "heading": "Get the free size & fit guide",
-        "text": "<p>A one-page PDF with every measurement, what fits inside, and how the leather ages. No sales mail.</p>",
-        "placeholder": "your@email.com",
-        "button_label": "Send it to me",
-        "tags": "newsletter, size-guide",
-        "success_text": "Thanks! The guide is on its way to your inbox.",
+        "heading": "Blijf op de hoogte",
+        "text": "<p>Nieuwe collecties, onderhoudstips voor je leren tas en af en toe een mooie actie. Je kunt je altijd weer afmelden.</p>",
+        "placeholder": "jouw@email.nl",
+        "button_label": "Aanmelden",
+        "tags": "newsletter",
+        "success_text": "Bedankt voor je aanmelding! Je hoort snel van ons.",
         "download_link": "",
-        "download_label": "Download the guide now",
+        "download_label": "",
         "background_color": "{{ settings.color_palette.background }}",
         "border_color": "{{ settings.color_palette.color2 }}",
         "button_color": "{{ settings.color_palette.foreground }}",

@@ -27,11 +27,12 @@
       "type": "subcategories",
       "settings": {
         "collections": [
-          "shop-all",
-          "small-goods",
-          "refill-care",
-          "travel",
-          "everyday-carry"
+          "leren-tassen",
+          "hippe-kleine-tasjes",
+          "leren-laptoptassen",
+          "leren-reistassen",
+          "leren-rugzakken",
+          "leren-portemonnees"
         ],
         "image_ratio": "16 / 9",
         "view_all_label": "",
