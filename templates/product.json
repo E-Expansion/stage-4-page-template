@@ -40,6 +40,7 @@
         "variant_picker": {
           "type": "_product-variant-picker",
           "settings": {
+            "color_label": "Colour",
             "size_option": "Size",
             "size_guide_page": "maatgids",
             "size_guide_label": "Welke tas past bij mij?",
@@ -218,7 +219,7 @@
             "ship_friday": true,
             "ship_saturday": false,
             "ship_sunday": false,
-            "accent_color": ""
+            "accent_color": "{{ settings.color_palette.foreground }}"
           },
           "blocks": {}
         },
@@ -329,17 +330,6 @@
         "padding-block-end": 48
       }
     },
-    "reviews": {
-      "type": "product-reviews",
-      "settings": {
-        "show_judgeme_widget": true,
-        "heading": "Wat klanten zeggen",
-        "align_with_grid": false,
-        "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 32,
-        "padding-block-end": 32
-      }
-    },
     "seo_text": {
       "type": "seo-text",
       "settings": {
@@ -350,6 +340,18 @@
         "border_color": "{{ settings.color_palette.color2 }}",
         "padding-block-start": 8,
         "padding-block-end": 8
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "settings": {
+        "show_judgeme_widget": true,
+        "heading": "Wat klanten zeggen",
+        "align_with_grid": false,
+        "background_color": "{{ settings.color_palette.background }}",
+        "border_color": "",
+        "padding-block-start": 32,
+        "padding-block-end": 32
       }
     },
     "faq": {
