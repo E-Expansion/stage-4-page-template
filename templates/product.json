@@ -272,9 +272,9 @@
         "certificate": {
           "type": "_product-certificate",
           "settings": {
-            "image": "shopify://shop_images/certificate.png",
+            "image": "shopify://shop_images/leather_working_group.webp",
             "heading": "Verantwoord leer",
-            "text": "<p>Spikes &amp; Sparrow is lid van de Leather Working Group en gebruikt alleen huiden die een bijproduct zijn van de vlees- en zuivelindustrie.</p>",
+            "text": "<p>Spikes & Sparrow is lid van de Leather Working Group en gebruikt alleen huiden die een bijproduct zijn van de vlees- en zuivelindustrie.</p>",
             "link_label": "Lees meer over ons leer",
             "link": "shopify://pages/ons-leer",
             "background_color": ""
