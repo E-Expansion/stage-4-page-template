@@ -150,7 +150,8 @@
             action="{{ routes.search_url }}"
             method="get"
             role="search"
-            class="site-header__search mobile:hidden"
+            class="site-header__search site-header__search--fit mobile:hidden"
+            style="--search-chars: {{ section.settings.search_placeholder | size }};"
           >
             <label
               for="SiteHeaderSearch-{{ section.id }}"
@@ -529,6 +530,20 @@
 
     &::-webkit-search-cancel-button {
       display: none;
+    }
+  }
+
+  /* Desktop search grows with its placeholder text, within a min and max width */
+  .site-header__search--fit {
+    width: auto;
+    max-width: none;
+
+    .site-header__search-input {
+      width: calc(
+        var(--search-chars, 16) * 1ch + var(--padding-xs) * 2 + var(--icon-size-sm) + var(--padding-2xs) + 1ch
+      );
+      min-width: 10rem;
+      max-width: 18rem;
     }
   }
 
