@@ -111,6 +111,13 @@
     "variant_button_radius": 0,
     "variant_button_width": "equal-width-buttons",
     "content_for_index": [],
+    "blocks": {
+      "16923248418847383345": {
+        "type": "shopify://apps/e-expansion-size-advice/blocks/size-advice/01a297c4-46aa-705c-8031-e6427a12d036",
+        "disabled": false,
+        "settings": {}
+      }
+    },
     "color_palette": {
       "background": "#ffffff",
       "foreground": "#161212",
